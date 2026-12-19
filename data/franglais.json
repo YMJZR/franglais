@@ -1,0 +1,4908 @@
+{
+  "meta": {
+    "name": "FRANGLAIS",
+    "title": "FRANGLAIS 英法双语词库 v3.1",
+    "version": "3.2",
+    "updated": "2026-12-19",
+    "note": "v3.2：80 个现代词（8 关×10 词）与 8 关×10 词假兄弟（含例句）；叙事按用户定稿；删除日常表达模块；新增法国大区图片与精确地图数据。"
+  },
+  "domains": [
+    {
+      "id": "religion",
+      "name": "宗教与教会",
+      "nameEn": "Religion & Church",
+      "intro": "1066 年诺曼征服后，诺曼人取代盎格鲁-撒克逊人出任主教、修道院长等要职，教会成为法语传播的重要渠道；拉丁语仍是礼仪与神学的通用语。英语中的宗教词汇因此形成两个来源层：church、bishop、priest、mass 等核心词是更早从拉丁语、希腊语进入日耳曼语和英语的旧词；religion、saint、mercy、charity、confession、theology、vicar、prayer 等神学、教义与教会管理词则多经法语进入英语。",
+      "quote": {
+        "fr": "L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant.",
+        "cn": "人只是一根芦苇，自然界最脆弱之物；却是一根会思想的芦苇。",
+        "author": "帕斯卡尔《思想录》"
+      },
+      "words": [
+        {
+          "id": "religion:religion",
+          "en": "religion",
+          "fr": "religion",
+          "cn": "宗教信仰",
+          "note": "英法同形（宗教信仰）",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:saint",
+          "en": "saint",
+          "fr": "saint",
+          "cn": "圣人",
+          "note": "英法同形（圣人）",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:mercy",
+          "en": "mercy",
+          "fr": "merci",
+          "cn": "怜悯、仁慈",
+          "note": "同源词；古法语 merci＝恩惠、怜悯，今法语转为“谢谢”。",
+          "sameSpelling": false,
+          "frModern": "merci（今义：谢谢）",
+          "review": "把 fr 中的中文括号移到 note"
+        },
+        {
+          "id": "religion:charity",
+          "en": "charity",
+          "fr": "charité",
+          "cn": "慈善、施舍",
+          "note": "慈善、施舍",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:confession",
+          "en": "confession",
+          "fr": "confession",
+          "cn": "忏悔、供认",
+          "note": "忏悔、供认",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:theology",
+          "en": "theology",
+          "fr": "théologie",
+          "cn": "神学",
+          "note": "神学",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:vicar",
+          "en": "vicar",
+          "fr": "vicaire",
+          "cn": "教区牧师",
+          "note": "教区牧师",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:prayer",
+          "en": "prayer",
+          "fr": "prière",
+          "cn": "祈祷",
+          "note": "祈祷",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:sermon",
+          "en": "sermon",
+          "fr": "sermon",
+          "cn": "布道、讲道",
+          "note": "布道、讲道",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:abbey",
+          "en": "abbey",
+          "fr": "abbaye",
+          "cn": "修道院",
+          "note": "修道院",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:faith",
+          "en": "faith",
+          "fr": "foi",
+          "cn": "信仰",
+          "note": "信仰（英语经古法语借入）",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:grace",
+          "en": "grace",
+          "fr": "grâce",
+          "cn": "恩典、优雅",
+          "note": "恩典、优雅",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:clergy",
+          "en": "clergy",
+          "fr": "clergé",
+          "cn": "神职人员",
+          "note": "神职人员",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:cathedral",
+          "en": "cathedral",
+          "fr": "cathédrale",
+          "cn": "大教堂",
+          "note": "大教堂",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:miracle",
+          "en": "miracle",
+          "fr": "miracle",
+          "cn": "奇迹",
+          "note": "奇迹",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:trinity",
+          "en": "trinity",
+          "fr": "trinité",
+          "cn": "三位一体",
+          "note": "三位一体",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:salvation",
+          "en": "salvation",
+          "fr": "salvation",
+          "cn": "拯救、救赎",
+          "note": "拯救、救赎",
+          "sameSpelling": true
+        },
+        {
+          "id": "religion:protestant",
+          "en": "protestant",
+          "fr": "protestant",
+          "cn": "新教徒",
+          "note": "16 世纪宗教改革时期自法语借入，与 1529 年施派尔抗议、胡格诺派、《南特敕令》相关；不是法国大革命时期的词。",
+          "sameSpelling": true,
+          "era": "16c."
+        },
+        {
+          "id": "religion:altar",
+          "en": "altar",
+          "fr": "autel",
+          "cn": "祭坛",
+          "note": "祭坛",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:paradise",
+          "en": "paradise",
+          "fr": "paradis",
+          "cn": "天堂",
+          "note": "天堂",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:angel",
+          "en": "angel",
+          "fr": "ange",
+          "cn": "天使",
+          "note": "天使（英语经法语借入）",
+          "sameSpelling": false
+        },
+        {
+          "id": "religion:chapel",
+          "en": "chapel",
+          "fr": "chapelle",
+          "cn": "小教堂",
+          "note": "小教堂",
+          "sameSpelling": false
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "政府与行政",
+      "nameEn": "Government",
+      "intro": "威廉一世把诺曼底的封建制度与行政管理方式带到英格兰。宫廷与行政口语长期使用法语，财政、文书档案则多用拉丁语；这种双语格局使英语的政府词汇大量来自法语：parliament/parlement、government/gouvernement、council/conseil、chancellor/chancelier、treaty/traité、tax/taxe 等。其中 parliament 源于法语 parler（说话），本义是“商议、会谈”。不过，最核心的王室称号 king、queen 仍是英语本族词，法语借词主要集中在制度与行政层面。",
+      "quote": {
+        "fr": "L'homme est né libre, et partout il est dans les fers.",
+        "cn": "人生而自由，却无往不在枷锁之中。",
+        "author": "卢梭《社会契约论》"
+      },
+      "words": [
+        {
+          "id": "government:parliament",
+          "en": "parliament",
+          "fr": "parlement",
+          "cn": "议会",
+          "note": "← 法语 parler（说话）→“说话的场所”",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:government",
+          "en": "government",
+          "fr": "gouvernement",
+          "cn": "政府",
+          "note": "政府",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:sovereign",
+          "en": "sovereign",
+          "fr": "souverain",
+          "cn": "君主、至高者",
+          "note": "君主、至高者",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:crown",
+          "en": "crown",
+          "fr": "couronne",
+          "cn": "王冠、王位",
+          "note": "王冠、王位",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:state",
+          "en": "state",
+          "fr": "état",
+          "cn": "国家、状态",
+          "note": "国家、状态",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:nation",
+          "en": "nation",
+          "fr": "nation",
+          "cn": "民族、国家",
+          "note": "民族、国家",
+          "sameSpelling": true
+        },
+        {
+          "id": "government:empire",
+          "en": "empire",
+          "fr": "empire",
+          "cn": "帝国",
+          "note": "帝国",
+          "sameSpelling": true
+        },
+        {
+          "id": "government:council",
+          "en": "council",
+          "fr": "conseil",
+          "cn": "议会、委员会",
+          "note": "议会、委员会",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:chancellor",
+          "en": "chancellor",
+          "fr": "chancelier",
+          "cn": "大臣、大法官",
+          "note": "大臣、大法官",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:minister",
+          "en": "minister",
+          "fr": "ministre",
+          "cn": "部长、大臣",
+          "note": "部长、大臣",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:mayor",
+          "en": "mayor",
+          "fr": "maire",
+          "cn": "市长",
+          "note": "市长",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:treaty",
+          "en": "treaty",
+          "fr": "traité",
+          "cn": "条约",
+          "note": "条约",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:tax",
+          "en": "tax",
+          "fr": "taxe",
+          "cn": "税",
+          "note": "税",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:liberty",
+          "en": "liberty",
+          "fr": "liberté",
+          "cn": "自由",
+          "note": "自由",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:sign",
+          "en": "sign",
+          "fr": "signe",
+          "cn": "签署、标记",
+          "note": "签署、标记",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:seal",
+          "en": "seal",
+          "fr": "sceau",
+          "cn": "封印、印章",
+          "note": "封印、印章",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:justice",
+          "en": "justice",
+          "fr": "justice",
+          "cn": "司法、正义",
+          "note": "司法、正义",
+          "sameSpelling": true
+        },
+        {
+          "id": "government:administration",
+          "en": "administration",
+          "fr": "administration",
+          "cn": "行政",
+          "note": "行政",
+          "sameSpelling": true
+        },
+        {
+          "id": "government:authority",
+          "en": "authority",
+          "fr": "autorité",
+          "cn": "权威、当局",
+          "note": "权威、当局",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:constitution",
+          "en": "constitution",
+          "fr": "constitution",
+          "cn": "宪法、构成",
+          "note": "宪法、构成",
+          "sameSpelling": true
+        },
+        {
+          "id": "government:republic",
+          "en": "republic",
+          "fr": "république",
+          "cn": "共和国",
+          "note": "共和国",
+          "sameSpelling": false
+        },
+        {
+          "id": "government:democracy",
+          "en": "democracy",
+          "fr": "démocratie",
+          "cn": "民主",
+          "note": "民主",
+          "sameSpelling": false
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "name": "法律与司法",
+      "nameEn": "Law & Justice",
+      "intro": "诺曼征服后，英格兰法庭长期使用法语和拉丁语，法律词汇大量从法语进入英语：jury/juré、judge/juge、court/cour、sentence、verdict、contract、defendant、plaintiff、heir/héritier 等。1362 年《法庭辩护法令》（Statute of Pleading）规定口头辩护改用英语，但诉讼记录仍用拉丁语，法律法语（Law French）在判例集与法庭用语中延续到 17 世纪；1731 年《法庭程序法》才进一步要求诉讼文书使用英语。因此，英语法律语言至今带有明显的法语层。",
+      "quote": {
+        "fr": "Il vaut mieux hasarder de sauver un coupable que de condamner un innocent.",
+        "cn": "宁可冒险放过罪犯，也不可冤枉无辜。",
+        "author": "伏尔泰《查第格》"
+      },
+      "words": [
+        {
+          "id": "law:jury",
+          "en": "jury",
+          "fr": "juré",
+          "cn": "陪审团",
+          "note": "英语 jury ← 盎格鲁-法语 juree“宣誓者团体”；法语 juré＝陪审员/宣誓者，现代法语“陪审团”也作 jury。",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:judge",
+          "en": "judge",
+          "fr": "juge",
+          "cn": "法官",
+          "note": "法官",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:court",
+          "en": "court",
+          "fr": "cour",
+          "cn": "法庭、宫廷",
+          "note": "法庭、宫廷",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:prison",
+          "en": "prison",
+          "fr": "prison",
+          "cn": "监狱",
+          "note": "监狱",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:crime",
+          "en": "crime",
+          "fr": "crime",
+          "cn": "罪行",
+          "note": "罪行",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:accuse",
+          "en": "accuse",
+          "fr": "accuser",
+          "cn": "指控",
+          "note": "指控",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:attorney",
+          "en": "attorney",
+          "fr": "avocat",
+          "cn": "律师",
+          "note": "英语 attorney 源自盎格鲁-法语 atorné“被委任者”；现代法语“律师”是 avocat。",
+          "sameSpelling": false,
+          "frSource": "古法语 atorné（← atorner 委任）",
+          "review": "fr 改为现代法语 avocat，词源放 note/frSource"
+        },
+        {
+          "id": "law:sentence",
+          "en": "sentence",
+          "fr": "sentence",
+          "cn": "判决；句子",
+          "note": "英法同形；法语 sentence 现多指“格言、句子”，法律“判决”常说 jugement。",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:verdict",
+          "en": "verdict",
+          "fr": "verdict",
+          "cn": "裁决",
+          "note": "源自盎格鲁-法语 verdit“真实之言”（ver＋dit）；英法同形。",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:contract",
+          "en": "contract",
+          "fr": "contrat",
+          "cn": "合同",
+          "note": "合同",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:defendant",
+          "en": "defendant",
+          "fr": "défendant",
+          "cn": "被告",
+          "note": "被告（← défendre 辩护）",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:plaintiff",
+          "en": "plaintiff",
+          "fr": "plaignant",
+          "cn": "原告",
+          "note": "英语 plaintiff 源自古法语 plaintif；现代法语民事原告常说 demandeur，plaignant 指控告人/申诉人。",
+          "sameSpelling": false,
+          "frSource": "古法语 plaintif（← plaindre 诉苦）",
+          "review": "fr 改为现代法语 plaignant（或 demandeur），词源放 note"
+        },
+        {
+          "id": "law:advocate",
+          "en": "advocate",
+          "fr": "avocat",
+          "cn": "辩护人、律师",
+          "note": "辩护人、律师",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:heir",
+          "en": "heir",
+          "fr": "héritier",
+          "cn": "继承人",
+          "note": "继承人",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:succession",
+          "en": "succession",
+          "fr": "succession",
+          "cn": "继承",
+          "note": "继承",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:inheritance",
+          "en": "inheritance",
+          "fr": "héritage",
+          "cn": "遗产",
+          "note": "遗产",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:pardon",
+          "en": "pardon",
+          "fr": "pardon",
+          "cn": "赦免",
+          "note": "赦免",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:jail",
+          "en": "jail",
+          "fr": "geôle",
+          "cn": "监狱",
+          "note": "监狱",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:proof",
+          "en": "proof",
+          "fr": "preuve",
+          "cn": "证据",
+          "note": "证据",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:statute",
+          "en": "statute",
+          "fr": "statut",
+          "cn": "法令",
+          "note": "法令（法语 statut＝身份、规章）",
+          "sameSpelling": false
+        },
+        {
+          "id": "law:testament",
+          "en": "testament",
+          "fr": "testament",
+          "cn": "遗嘱",
+          "note": "遗嘱",
+          "sameSpelling": true
+        },
+        {
+          "id": "law:appeal",
+          "en": "appeal",
+          "fr": "appel",
+          "cn": "上诉、呼吁",
+          "note": "上诉、呼吁",
+          "sameSpelling": false
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "文化与艺术",
+      "nameEn": "Culture & Arts",
+      "intro": "诺曼征服后，英格兰王室与上层社会长期效仿法国宫廷文化，盎格鲁-诺曼法语文学在英国本土兴起：12 世纪已有瓦斯的《布鲁特传奇》、玛丽·德·法兰西的《短歌集》等作品，传为乔叟所译的《玫瑰传奇》也取材于法语长诗。dance/danse、music/musique、poem/poème、art、fashion/façon、collar/collier、ballet 等文化、艺术与时尚词汇多来自法语；ballet 在 17 世纪斯图亚特王朝复辟时期经法国宫廷传入英国，avant-garde 则是 19—20 世纪艺术先锋派直接借入的法语词。1685 年路易十四废除《南特敕令》后，大批胡格诺教徒流亡英国，带去的主要是丝织、钟表、造纸、玻璃等技艺。",
+      "quote": {
+        "fr": "La forme, c'est le fond.",
+        "cn": "形式就是内容。",
+        "author": "维克多·雨果《论美之用》（Utilité du Beau）",
+        "note": "广泛流传的“La forme, c'est le fond qui remonte à la surface”未在可靠原始文本中找到；雨果《论美之用》原文作“que la forme, c'est le fond”。建议改用可核实的短句，或换成其他雨果名句。"
+      },
+      "words": [
+        {
+          "id": "culture:dance",
+          "en": "dance",
+          "fr": "danse",
+          "cn": "舞蹈",
+          "note": "舞蹈",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:music",
+          "en": "music",
+          "fr": "musique",
+          "cn": "音乐",
+          "note": "音乐",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:poem",
+          "en": "poem",
+          "fr": "poème",
+          "cn": "诗歌",
+          "note": "诗歌",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:art",
+          "en": "art",
+          "fr": "art",
+          "cn": "艺术",
+          "note": "艺术",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:colour",
+          "en": "colour",
+          "fr": "couleur",
+          "cn": "颜色",
+          "note": "颜色",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:fashion",
+          "en": "fashion",
+          "fr": "façon",
+          "cn": "时尚",
+          "note": "英语 fashion ← 古法语 façon“方式、做法、外观”；现代法语 façon＝方式，时尚＝mode。",
+          "sameSpelling": false,
+          "frModern": "mode"
+        },
+        {
+          "id": "culture:collar",
+          "en": "collar",
+          "fr": "collier",
+          "cn": "衣领",
+          "note": "英语 collar ← 古法语 coler/collier；现代法语 collier＝项链，衣领＝col。",
+          "sameSpelling": false,
+          "frModern": "col"
+        },
+        {
+          "id": "culture:chemise",
+          "en": "chemise",
+          "fr": "chemise",
+          "cn": "衬衣",
+          "note": "衬衣",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:robe",
+          "en": "robe",
+          "fr": "robe",
+          "cn": "长袍、连衣裙",
+          "note": "长袍、连衣裙",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:literature",
+          "en": "literature",
+          "fr": "littérature",
+          "cn": "文学",
+          "note": "拉丁语 litteratura，可能经古法语进入英语；属于拉丁语/法语混合层。",
+          "sameSpelling": false,
+          "era": "拉丁语/法语层"
+        },
+        {
+          "id": "culture:romance",
+          "en": "romance",
+          "fr": "romance",
+          "cn": "传奇、爱情故事",
+          "note": "传奇、爱情故事",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:story",
+          "en": "story",
+          "fr": "histoire",
+          "cn": "故事",
+          "note": "英语 story ← 盎格鲁-法语 estorie；法语 histoire＝历史/故事。",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:legend",
+          "en": "legend",
+          "fr": "légende",
+          "cn": "传说",
+          "note": "传说",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:theatre",
+          "en": "theatre",
+          "fr": "théâtre",
+          "cn": "戏剧",
+          "note": "戏剧",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:comedy",
+          "en": "comedy",
+          "fr": "comédie",
+          "cn": "喜剧",
+          "note": "喜剧",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:tragedy",
+          "en": "tragedy",
+          "fr": "tragédie",
+          "cn": "悲剧",
+          "note": "悲剧",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:ballet",
+          "en": "ballet",
+          "fr": "ballet",
+          "cn": "芭蕾",
+          "note": "17 世纪斯图亚特王朝复辟时期自法语借入，法语 ballet 又源自意大利语 balletto。",
+          "sameSpelling": true,
+          "era": "17c."
+        },
+        {
+          "id": "culture:poetry",
+          "en": "poetry",
+          "fr": "poésie",
+          "cn": "诗歌",
+          "note": "英语 poetry 经古法语 poeterie/poésie 借入；opera 源自意大利语，不属法语借词。",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "culture:gallery",
+          "en": "gallery",
+          "fr": "galerie",
+          "cn": "画廊",
+          "note": "画廊",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:portrait",
+          "en": "portrait",
+          "fr": "portrait",
+          "cn": "肖像",
+          "note": "肖像",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:sculpture",
+          "en": "sculpture",
+          "fr": "sculpture",
+          "cn": "雕塑",
+          "note": "拉丁语词源 sculptura；英语或经古法语，但也常被视为拉丁语直借，不是典型诺曼法语借词。",
+          "sameSpelling": true,
+          "era": "拉丁语层",
+          "review": "保留时请加说明；或替换为其他法语词"
+        },
+        {
+          "id": "culture:melody",
+          "en": "melody",
+          "fr": "mélodie",
+          "cn": "旋律",
+          "note": "旋律",
+          "sameSpelling": false
+        },
+        {
+          "id": "culture:ballotte",
+          "en": "ballotté",
+          "fr": "ballotté",
+          "cn": "巴洛特舞姿",
+          "note": "巴洛特舞姿（芭蕾术语，论文作 ballotte）",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:chasse",
+          "en": "chassé",
+          "fr": "chassé",
+          "cn": "快滑步",
+          "note": "快滑步（芭蕾术语，论文作 chasse）",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:pirouette",
+          "en": "pirouette",
+          "fr": "pirouette",
+          "cn": "单足旋转",
+          "note": "单足旋转（芭蕾术语，论文作 cirouette 应为笔误）",
+          "sameSpelling": true
+        },
+        {
+          "id": "culture:avant-garde",
+          "en": "avant-garde",
+          "fr": "avant-garde",
+          "cn": "先锋、前卫",
+          "note": "先锋、前卫（艺术流派，英语直接借用法语词）",
+          "sameSpelling": true,
+          "era": "20c."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "饮食与烹饪",
+      "nameEn": "Food & Cooking",
+      "intro": "英语中有一组著名的“牲畜—肉食”对照：活着的动物说 sheep、swine、deer、calf，端上餐桌的肉却说 mutton、pork、venison、beef，分别来自法语 mouton、porc、venaison、bœuf。通常的解释是：诺曼贵族掌握土地与烹饪话语权，法语词因此进入“肉食”这一上层消费领域；但也要注意，农民同样食用猪肉、培根等，并非完全吃不到肉，平民的主食仍以面包、麦粥和豆类为主。这组词反映的是社会分工与语言威望的差异，而不是绝对的饮食隔离。",
+      "quote": {
+        "fr": "Dis-moi ce que tu manges, je te dirai ce que tu es.",
+        "cn": "告诉我你吃什么，我就知道你是什么样的人。",
+        "author": "布里亚-萨瓦兰《味觉生理学》"
+      },
+      "words": [
+        {
+          "id": "food:beef",
+          "en": "beef",
+          "fr": "bœuf",
+          "cn": "牛肉",
+          "note": "牛肉（← 法语 bœuf 牛）",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:pork",
+          "en": "pork",
+          "fr": "porc",
+          "cn": "猪肉",
+          "note": "猪肉",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:mutton",
+          "en": "mutton",
+          "fr": "mouton",
+          "cn": "羊肉",
+          "note": "羊肉",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:veal",
+          "en": "veal",
+          "fr": "veau",
+          "cn": "小牛肉",
+          "note": "小牛肉",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:venison",
+          "en": "venison",
+          "fr": "venaison",
+          "cn": "鹿肉",
+          "note": "鹿肉",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:poultry",
+          "en": "poultry",
+          "fr": "poulet",
+          "cn": "家禽；鸡肉",
+          "note": "英语 poultry ← 古法语 pouletrie（← poulet）；现代法语 volaille＝家禽，poulet＝鸡（肉）。",
+          "sameSpelling": false,
+          "frModern": "volaille"
+        },
+        {
+          "id": "food:cuisine",
+          "en": "cuisine",
+          "fr": "cuisine",
+          "cn": "烹饪、菜系",
+          "note": "烹饪、菜系",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:soup",
+          "en": "soup",
+          "fr": "soupe",
+          "cn": "汤",
+          "note": "汤",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:sauce",
+          "en": "sauce",
+          "fr": "sauce",
+          "cn": "酱汁",
+          "note": "酱汁",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:salad",
+          "en": "salad",
+          "fr": "salade",
+          "cn": "沙拉",
+          "note": "沙拉",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:dessert",
+          "en": "dessert",
+          "fr": "dessert",
+          "cn": "甜点",
+          "note": "甜点",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:restaurant",
+          "en": "restaurant",
+          "fr": "restaurant",
+          "cn": "餐厅",
+          "note": "餐厅",
+          "sameSpelling": true,
+          "era": "19c."
+        },
+        {
+          "id": "food:menu",
+          "en": "menu",
+          "fr": "menu",
+          "cn": "菜单",
+          "note": "法语 menu＝套餐菜单；单点菜单常说 la carte；menu 也有“细小”之义。",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:chef",
+          "en": "chef",
+          "fr": "chef",
+          "cn": "主厨",
+          "note": "法语 chef＝首领、头目；“厨师长”是 chef cuisinier；英语 chef 19 世纪借入，专指主厨。",
+          "sameSpelling": true,
+          "frModern": "chef cuisinier",
+          "era": "19c."
+        },
+        {
+          "id": "food:dinner",
+          "en": "dinner",
+          "fr": "dîner",
+          "cn": "正餐、晚餐",
+          "note": "英语 dinner ← 古法语 disner（进食）；法语 dîner 现指晚餐。",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:feast",
+          "en": "feast",
+          "fr": "fête",
+          "cn": "盛宴",
+          "note": "英语 feast ← 古法语 feste；法语 fête＝节日、派对，“盛宴”是 festin。",
+          "sameSpelling": false,
+          "frModern": "festin"
+        },
+        {
+          "id": "food:boil",
+          "en": "boil",
+          "fr": "bouillir",
+          "cn": "煮",
+          "note": "煮",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:fruit",
+          "en": "fruit",
+          "fr": "fruit",
+          "cn": "水果",
+          "note": "水果",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:appetite",
+          "en": "appetite",
+          "fr": "appétit",
+          "cn": "食欲",
+          "note": "食欲",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:sausage",
+          "en": "sausage",
+          "fr": "saucisse",
+          "cn": "香肠",
+          "note": "香肠",
+          "sameSpelling": false
+        },
+        {
+          "id": "food:biscuit",
+          "en": "biscuit",
+          "fr": "biscuit",
+          "cn": "饼干",
+          "note": "饼干",
+          "sameSpelling": true
+        },
+        {
+          "id": "food:omelette",
+          "en": "omelette",
+          "fr": "omelette",
+          "cn": "煎蛋饼",
+          "note": "煎蛋饼",
+          "sameSpelling": true
+        }
+      ]
+    },
+    {
+      "id": "nobility",
+      "name": "贵族头衔与等级",
+      "nameEn": "Nobility & Rank",
+      "intro": "1066 年后，诺曼贵族取代盎格鲁-撒克逊贵族，成为英格兰的统治阶层，爵位和身份等级词汇随之从法语进入英语：duke/duc、marquis、viscount/vicomte、baron、count/comte、noble、dame、master/maître、servant 等。viscount 由 vice-（副）+ count（伯爵）构成，peer/pair、sir/sire、madam/madame 等称呼也沿用至今。这些词记录的是新的统治阶层及其等级秩序；其中 servant 严格说是身份/职业词，不是爵位。",
+      "quote": {
+        "fr": "Selon que vous serez puissant ou misérable, les jugements de cour vous rendront blanc ou noir.",
+        "cn": "无论你强大还是可怜，法庭的判决总会让你或白或黑。",
+        "author": "拉封丹《患瘟疫的动物》（Fables, VII, 1）",
+        "note": "标题旧译《动物得瘟疫》可改为《患瘟疫的动物》；若想更贴合“贵族头衔”，可考虑博马舍《费加罗的婚礼》第五幕第三场：“Vous vous êtes donné la peine de naître, et rien de plus.”（你只是费心出生罢了，别的什么也没做。）"
+      },
+      "words": [
+        {
+          "id": "nobility:duke",
+          "en": "duke",
+          "fr": "duc",
+          "cn": "公爵",
+          "note": "公爵",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:duchess",
+          "en": "duchess",
+          "fr": "duchesse",
+          "cn": "公爵夫人",
+          "note": "公爵夫人",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:prince",
+          "en": "prince",
+          "fr": "prince",
+          "cn": "王子",
+          "note": "王子",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:princess",
+          "en": "princess",
+          "fr": "princesse",
+          "cn": "公主",
+          "note": "公主",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:marquis",
+          "en": "marquis",
+          "fr": "marquis",
+          "cn": "侯爵",
+          "note": "侯爵",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:viscount",
+          "en": "viscount",
+          "fr": "vicomte",
+          "cn": "子爵",
+          "note": "子爵（副＋伯爵）",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:baron",
+          "en": "baron",
+          "fr": "baron",
+          "cn": "男爵",
+          "note": "男爵",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:count",
+          "en": "count",
+          "fr": "comte",
+          "cn": "伯爵",
+          "note": "伯爵",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:countess",
+          "en": "countess",
+          "fr": "comtesse",
+          "cn": "伯爵夫人",
+          "note": "伯爵夫人",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:noble",
+          "en": "noble",
+          "fr": "noble",
+          "cn": "贵族（的）",
+          "note": "贵族（的）",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:dame",
+          "en": "dame",
+          "fr": "dame",
+          "cn": "贵妇人",
+          "note": "贵妇人",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:master",
+          "en": "master",
+          "fr": "maître",
+          "cn": "主人、大师",
+          "note": "主人、大师",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:servant",
+          "en": "servant",
+          "fr": "serviteur",
+          "cn": "仆人",
+          "note": "英语 servant ← 古法语 servant；现代法语名词“仆人”是 serviteur（男）/ servante（女）；servant 在法语中主要是现在分词/形容词。",
+          "sameSpelling": false,
+          "frSource": "古法语 servant（servir 的现在分词）",
+          "review": "fr 改为 serviteur，避免 servant(e) 混排"
+        },
+        {
+          "id": "nobility:royal",
+          "en": "royal",
+          "fr": "royal",
+          "cn": "王室的",
+          "note": "王室的",
+          "sameSpelling": true
+        },
+        {
+          "id": "nobility:throne",
+          "en": "throne",
+          "fr": "trône",
+          "cn": "王位",
+          "note": "王位",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:majesty",
+          "en": "majesty",
+          "fr": "majesté",
+          "cn": "陛下、威严",
+          "note": "陛下、威严",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:regent",
+          "en": "regent",
+          "fr": "régent",
+          "cn": "摄政",
+          "note": "摄政",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:peer",
+          "en": "peer",
+          "fr": "pair",
+          "cn": "贵族（上院议员）",
+          "note": "贵族（上院议员）",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:sir",
+          "en": "sir",
+          "fr": "sire",
+          "cn": "爵士、阁下",
+          "note": "爵士、阁下",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:madam",
+          "en": "madam",
+          "fr": "madame",
+          "cn": "夫人",
+          "note": "夫人（我的＋夫人）",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:chivalry",
+          "en": "chivalry",
+          "fr": "chevalerie",
+          "cn": "骑士精神",
+          "note": "骑士精神",
+          "sameSpelling": false
+        },
+        {
+          "id": "nobility:honour",
+          "en": "honour",
+          "fr": "honneur",
+          "cn": "荣誉",
+          "note": "荣誉",
+          "sameSpelling": false
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "name": "军事",
+      "nameEn": "Military",
+      "intro": "1066 年诺曼征服本身是一场军事征服，诺曼人带来了骑士、城堡和法语军事词汇。army/armée、soldier/soldat、castle/château、battle/bataille、siege/siège、victory/victoire、enemy/ennemi、lieutenant、sergeant 等都来自法语；lieutenant 由 lieu（地方）+ tenant（持有者）构成，本义是“代理者”。连 war 也源自法语 guerre（更早来自法兰克语 *werra），英语本族语里则保留了 fight 等词；war 可以说是一个“去了法国又回来”的日耳曼词。",
+      "quote": {
+        "fr": "Ceux qui vivent, ce sont ceux qui luttent.",
+        "cn": "活着的人，是奋斗的人。",
+        "author": "雨果《惩罚集》"
+      },
+      "words": [
+        {
+          "id": "military:army",
+          "en": "army",
+          "fr": "armée",
+          "cn": "军队",
+          "note": "军队",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:soldier",
+          "en": "soldier",
+          "fr": "soldat",
+          "cn": "士兵",
+          "note": "士兵",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:castle",
+          "en": "castle",
+          "fr": "château",
+          "cn": "城堡",
+          "note": "城堡",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:war",
+          "en": "war",
+          "fr": "guerre",
+          "cn": "战争",
+          "note": "战争",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:battle",
+          "en": "battle",
+          "fr": "bataille",
+          "cn": "战役",
+          "note": "战役",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:navy",
+          "en": "navy",
+          "fr": "marine",
+          "cn": "海军",
+          "note": "英语 navy ← 古法语 navie“船队”；现代法语“海军”是 marine，“船”是 navire。",
+          "sameSpelling": false,
+          "frSource": "古法语 navie（船队）",
+          "era": "14c.",
+          "review": "fr 改为 marine（或保留 navire 但注明是“船”不是“海军”）"
+        },
+        {
+          "id": "military:captain",
+          "en": "captain",
+          "fr": "capitaine",
+          "cn": "上尉、船长",
+          "note": "上尉、船长",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "military:lieutenant",
+          "en": "lieutenant",
+          "fr": "lieutenant",
+          "cn": "中尉",
+          "note": "lieu（地方）+ tenant（持有者）＝“代理者”；英法同形。",
+          "sameSpelling": true,
+          "era": "14c."
+        },
+        {
+          "id": "military:sergeant",
+          "en": "sergeant",
+          "fr": "sergent",
+          "cn": "军士",
+          "note": "军士",
+          "sameSpelling": false,
+          "era": "12c."
+        },
+        {
+          "id": "military:guard",
+          "en": "guard",
+          "fr": "garde",
+          "cn": "守卫",
+          "note": "守卫",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:siege",
+          "en": "siege",
+          "fr": "siège",
+          "cn": "围城",
+          "note": "法语 siège＝座位、所在地、围困；英语 siege 专指围城。",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:victory",
+          "en": "victory",
+          "fr": "victoire",
+          "cn": "胜利",
+          "note": "胜利",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:enemy",
+          "en": "enemy",
+          "fr": "ennemi",
+          "cn": "敌人",
+          "note": "敌人",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:peace",
+          "en": "peace",
+          "fr": "paix",
+          "cn": "和平",
+          "note": "和平",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:banner",
+          "en": "banner",
+          "fr": "bannière",
+          "cn": "旗帜",
+          "note": "旗帜",
+          "sameSpelling": false
+        },
+        {
+          "id": "military:colonel",
+          "en": "colonel",
+          "fr": "colonel",
+          "cn": "上校",
+          "note": "上校",
+          "sameSpelling": true,
+          "era": "16c."
+        },
+        {
+          "id": "military:general",
+          "en": "general",
+          "fr": "général",
+          "cn": "将军",
+          "note": "将军",
+          "sameSpelling": false,
+          "era": "16c."
+        },
+        {
+          "id": "military:major",
+          "en": "major",
+          "fr": "major",
+          "cn": "少校",
+          "note": "少校",
+          "sameSpelling": true,
+          "era": "16c."
+        },
+        {
+          "id": "military:artillery",
+          "en": "artillery",
+          "fr": "artillerie",
+          "cn": "炮兵、火炮",
+          "note": "炮兵、火炮",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "military:regiment",
+          "en": "regiment",
+          "fr": "régiment",
+          "cn": "团",
+          "note": "团",
+          "sameSpelling": false,
+          "era": "16c."
+        },
+        {
+          "id": "military:fortress",
+          "en": "fortress",
+          "fr": "forteresse",
+          "cn": "要塞",
+          "note": "要塞",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "military:armour",
+          "en": "armour",
+          "fr": "armure",
+          "cn": "铠甲",
+          "note": "铠甲",
+          "sameSpelling": false,
+          "era": "13c."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "经济与商业",
+      "nameEn": "Economy & Trade",
+      "intro": "诺曼征服后，英格兰与欧洲大陆的贸易联系增强，法语也进入商业与账目用语。英语中的商业词汇多借自法语：merchant/marchand、money/monnaie、price/prix、pay/payer、market/marché、profit、rent、salary 等。budget 的经历尤为有趣：它来自古法语 bougette（小皮袋），进入英语后指“预算”，18 世纪又回流法语成为 budget；purchase 来自古法语 pourchasser（追赶、追求），今义“购买”则是英语内部的发展。法语借词并非都停留在 1066—1453 年，restaurant、chauffeur 等是 19—20 世纪的借词。",
+      "quote": {
+        "fr": "Le superflu, chose très nécessaire.",
+        "cn": "多余之物，不可或缺。",
+        "author": "伏尔泰《世俗之人》（Le Mondain, 1736）",
+        "note": "Le Mondain 旧译《摩登人》易生歧义，建议用《世俗之人》或《世界人》。"
+      },
+      "words": [
+        {
+          "id": "economy:merchant",
+          "en": "merchant",
+          "fr": "marchand",
+          "cn": "商人",
+          "note": "商人",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:money",
+          "en": "money",
+          "fr": "monnaie",
+          "cn": "钱",
+          "note": "钱（法语 monnaie＝零钱、货币）",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:price",
+          "en": "price",
+          "fr": "prix",
+          "cn": "价格",
+          "note": "价格",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:pay",
+          "en": "pay",
+          "fr": "payer",
+          "cn": "支付",
+          "note": "支付",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:purchase",
+          "en": "purchase",
+          "fr": "acheter",
+          "cn": "购买",
+          "note": "英语 purchase ← 古法语 pourchasser；现代法语“购买”是 acheter。",
+          "sameSpelling": false,
+          "frSource": "古法语 pourchasser（追赶、追求）",
+          "review": "fr 改为 acheter，词源放 note"
+        },
+        {
+          "id": "economy:market",
+          "en": "market",
+          "fr": "marché",
+          "cn": "市场",
+          "note": "市场",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:bargain",
+          "en": "bargain",
+          "fr": "marchander",
+          "cn": "讨价还价；便宜货",
+          "note": "英语 bargain ← 古法语 bargaigner；现代法语动词 marchander，名词“便宜货”bonne affaire。",
+          "sameSpelling": false,
+          "frSource": "古法语 bargaigner（讨价还价）",
+          "review": "fr 改为 marchander，词源放 note"
+        },
+        {
+          "id": "economy:budget",
+          "en": "budget",
+          "fr": "budget",
+          "cn": "预算",
+          "note": "古法语 bougette → 英语 budget → 18 世纪回流法语 budget；典型“往返借词”。",
+          "sameSpelling": true,
+          "frSource": "古法语 bougette（小皮袋）"
+        },
+        {
+          "id": "economy:discount",
+          "en": "discount",
+          "fr": "remise",
+          "cn": "折扣",
+          "note": "英语 discount ← 古法语 descompter；现代法语“折扣”是 remise / réduction。",
+          "sameSpelling": false,
+          "frSource": "古法语 descompter",
+          "review": "fr 改为 remise，词源放 note"
+        },
+        {
+          "id": "economy:commerce",
+          "en": "commerce",
+          "fr": "commerce",
+          "cn": "商业",
+          "note": "商业",
+          "sameSpelling": true
+        },
+        {
+          "id": "economy:finance",
+          "en": "finance",
+          "fr": "finance",
+          "cn": "金融",
+          "note": "金融",
+          "sameSpelling": true
+        },
+        {
+          "id": "economy:profit",
+          "en": "profit",
+          "fr": "profit",
+          "cn": "利润",
+          "note": "利润",
+          "sameSpelling": true
+        },
+        {
+          "id": "economy:rent",
+          "en": "rent",
+          "fr": "rente",
+          "cn": "租金",
+          "note": "租金（法语 rente＝年金）",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:receipt",
+          "en": "receipt",
+          "fr": "recette",
+          "cn": "收据",
+          "note": "收据（法语 recette＝收入、食谱）",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:account",
+          "en": "account",
+          "fr": "compte",
+          "cn": "账户；账目",
+          "note": "英语 account ← 古法语 aconte；现代法语 compte＝账户、账目。",
+          "sameSpelling": false,
+          "frSource": "古法语 aconte",
+          "review": "fr 改为 compte，词源放 note"
+        },
+        {
+          "id": "economy:credit",
+          "en": "credit",
+          "fr": "crédit",
+          "cn": "信用",
+          "note": "信用",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:debt",
+          "en": "debt",
+          "fr": "dette",
+          "cn": "债务",
+          "note": "债务",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:salary",
+          "en": "salary",
+          "fr": "salaire",
+          "cn": "工资",
+          "note": "工资",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:revenue",
+          "en": "revenue",
+          "fr": "revenu",
+          "cn": "收入",
+          "note": "收入",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:economy",
+          "en": "economy",
+          "fr": "économie",
+          "cn": "经济",
+          "note": "经济",
+          "sameSpelling": false
+        },
+        {
+          "id": "economy:insurance",
+          "en": "insurance",
+          "fr": "assurance",
+          "cn": "保险",
+          "note": "英语 insurance 是 ensurance 的变体，源自盎格鲁-法语 enseurance；法语 assurance 是同源对应词，但不是英语 insurance 的直接来源。",
+          "sameSpelling": false,
+          "review": "保留但标注“同源对应，非直接借词”"
+        },
+        {
+          "id": "economy:expense",
+          "en": "expense",
+          "fr": "dépense",
+          "cn": "开支、费用",
+          "note": "英语 expense ← 古法语 espense；法语 dépense＝开支。",
+          "sameSpelling": false,
+          "era": "14c."
+        }
+      ]
+    },
+    {
+      "id": "occupation",
+      "name": "工种与职业",
+      "nameEn": "Trades & Professions",
+      "intro": "诺曼征服后有说法语的工匠、商人和教士来到英格兰。与城市行业、技术和专业服务相关的职业名称多来自法语，如 tailor/tailleur、mason/maçon、painter/peintre、surgeon/chirurgien、carpenter/charpentier、butcher/boucher；shoemaker（鞋匠）、miller（磨坊主）、baker（面包师）、smith（铁匠）、weaver（织工）等则保留英语本族词。不过这种分布并非绝对（butcher、baker 都是常见行业），总体趋势是：法语词更多进入与上层消费、专业技艺和城市行会相关的领域，英语词则留在更日常的手工行当。职业词汇的分布反映了当时的社会分工和语言地位差异。",
+      "quote": {
+        "fr": "Il faut cultiver notre jardin.",
+        "cn": "必须耕耘我们自己的园地。",
+        "author": "伏尔泰《老实人》"
+      },
+      "words": [
+        {
+          "id": "occupation:tailor",
+          "en": "tailor",
+          "fr": "tailleur",
+          "cn": "裁缝",
+          "note": "裁缝（← tailler 裁剪）",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:mason",
+          "en": "mason",
+          "fr": "maçon",
+          "cn": "石匠",
+          "note": "石匠",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:butcher",
+          "en": "butcher",
+          "fr": "boucher",
+          "cn": "屠夫",
+          "note": "屠夫",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:carpenter",
+          "en": "carpenter",
+          "fr": "charpentier",
+          "cn": "木匠",
+          "note": "木匠",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:painter",
+          "en": "painter",
+          "fr": "peintre",
+          "cn": "画家",
+          "note": "画家",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:surgeon",
+          "en": "surgeon",
+          "fr": "chirurgien",
+          "cn": "外科医生",
+          "note": "外科医生",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:barber",
+          "en": "barber",
+          "fr": "barbier",
+          "cn": "理发师",
+          "note": "理发师",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:doctor",
+          "en": "doctor",
+          "fr": "docteur",
+          "cn": "医生、博士",
+          "note": "医生、博士",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:engineer",
+          "en": "engineer",
+          "fr": "ingénieur",
+          "cn": "工程师",
+          "note": "工程师",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "occupation:architect",
+          "en": "architect",
+          "fr": "architecte",
+          "cn": "建筑师",
+          "note": "建筑师",
+          "sameSpelling": false,
+          "era": "16c."
+        },
+        {
+          "id": "occupation:artist",
+          "en": "artist",
+          "fr": "artiste",
+          "cn": "艺术家",
+          "note": "艺术家",
+          "sameSpelling": false,
+          "era": "16c."
+        },
+        {
+          "id": "occupation:author",
+          "en": "author",
+          "fr": "auteur",
+          "cn": "作者",
+          "note": "作者",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:poet",
+          "en": "poet",
+          "fr": "poète",
+          "cn": "诗人",
+          "note": "诗人",
+          "sameSpelling": false
+        },
+        {
+          "id": "occupation:professor",
+          "en": "professor",
+          "fr": "professeur",
+          "cn": "教授、教师",
+          "note": "教授、教师",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "occupation:secretary",
+          "en": "secretary",
+          "fr": "secrétaire",
+          "cn": "秘书",
+          "note": "秘书",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "occupation:treasurer",
+          "en": "treasurer",
+          "fr": "trésorier",
+          "cn": "财务主管",
+          "note": "财务主管",
+          "sameSpelling": false,
+          "era": "13c."
+        },
+        {
+          "id": "occupation:councillor",
+          "en": "councillor",
+          "fr": "conseiller",
+          "cn": "顾问、议员",
+          "note": "顾问、议员",
+          "sameSpelling": false,
+          "era": "14c."
+        },
+        {
+          "id": "occupation:chauffeur",
+          "en": "chauffeur",
+          "fr": "chauffeur",
+          "cn": "司机",
+          "note": "司机",
+          "sameSpelling": true,
+          "era": "19c."
+        },
+        {
+          "id": "occupation:sommelier",
+          "en": "sommelier",
+          "fr": "sommelier",
+          "cn": "侍酒师",
+          "note": "侍酒师",
+          "sameSpelling": true,
+          "era": "20c."
+        },
+        {
+          "id": "occupation:grocer",
+          "en": "grocer",
+          "fr": "épicier",
+          "cn": "杂货商",
+          "note": "英语 grocer ← 盎格鲁-法语 grosser（批发商）；法语 épicier＝杂货商。",
+          "sameSpelling": false,
+          "era": "13c."
+        }
+      ]
+    }
+  ],
+  "affixes": [
+    {
+      "id": "con",
+      "type": "prefix",
+      "affix": "con- / com-",
+      "frAffix": "con- / com-",
+      "meaning": "共同、一起",
+      "intro": "con- / com- 表示“共同、一起”：concur（一起跑→一致/ concur），法语 concourir 偏“竞争、协作”。",
+      "examples": [
+        {
+          "en": "concur",
+          "fr": "concourir",
+          "cn": "同意；同时发生",
+          "note": "con- 共同 + currere 跑；法语 concourir 偏“竞争、协作”"
+        },
+        {
+          "en": "conclude",
+          "fr": "conclure",
+          "cn": "得出结论；结束",
+          "note": "con- 共同 + claudere 关闭 → 关在一起 → 结束"
+        },
+        {
+          "en": "connect",
+          "fr": "connecter",
+          "cn": "连接",
+          "note": "con- 共同 + nectere 绑"
+        },
+        {
+          "en": "consist",
+          "fr": "consister",
+          "cn": "由…组成；在于",
+          "note": "con- 共同 + sistere 站立 → 站在一起"
+        },
+        {
+          "en": "convene",
+          "fr": "convenir",
+          "cn": "召集；集会",
+          "note": "con- 共同 + venire 来；法语 convenir＝适合、商定"
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "type": "prefix",
+      "affix": "de- / dé-",
+      "frAffix": "dé-",
+      "meaning": "向下、去除、加强",
+      "intro": "de- / dé- 表示“向下、去除、加强”：descendre（下去）、démolir（拆掉）。注意 demander 在法语是“询问、请求”。",
+      "examples": [
+        {
+          "en": "descend",
+          "fr": "descendre",
+          "cn": "下降",
+          "note": "de- 向下 + scandere 爬"
+        },
+        {
+          "en": "decline",
+          "fr": "décliner",
+          "cn": "下降；拒绝；变格",
+          "note": "de- 向下 + clinare 倾斜"
+        },
+        {
+          "en": "demand",
+          "fr": "demander",
+          "cn": "要求；需求",
+          "note": "de- 加强 + mandare 委托；法语 demander＝询问、请求"
+        },
+        {
+          "en": "defend",
+          "fr": "défendre",
+          "cn": "防御；辩护",
+          "note": "de- 去除 + fendere 击打 → 挡开"
+        },
+        {
+          "en": "demolish",
+          "fr": "démolir",
+          "cn": "拆除",
+          "note": "de- 去除 + moliri 建造"
+        }
+      ]
+    },
+    {
+      "id": "dis",
+      "type": "prefix",
+      "affix": "dis- / dés-",
+      "frAffix": "dis- / dés-",
+      "meaning": "分开、否定",
+      "intro": "dis- / dés- 表示“分开、否定”：découvrir（揭开→发现）、désarmer（解除武装）。",
+      "examples": [
+        {
+          "en": "discover",
+          "fr": "découvrir",
+          "cn": "发现",
+          "note": "dis- 去除 + cover 盖 → 揭开"
+        },
+        {
+          "en": "discuss",
+          "fr": "discuter",
+          "cn": "讨论",
+          "note": "dis- 分开 + quatere 摇/击 → 拆开分析"
+        },
+        {
+          "en": "disappear",
+          "fr": "disparaître",
+          "cn": "消失",
+          "note": "dis- 否定 + appear 出现"
+        },
+        {
+          "en": "disarm",
+          "fr": "désarmer",
+          "cn": "解除武装",
+          "note": "dés- 去除 + arme 武器"
+        },
+        {
+          "en": "distribute",
+          "fr": "distribuer",
+          "cn": "分配",
+          "note": "dis- 分开 + tribuere 给予"
+        }
+      ]
+    },
+    {
+      "id": "ex",
+      "type": "prefix",
+      "affix": "ex- / é-",
+      "frAffix": "ex- / é-",
+      "meaning": "向外（法语 é- 不表“前任”）",
+      "intro": "ex- / é- 表示“向外、出来”：exporter（运出）、exprimer（压出→表达）。英语 ex- 的“前任”义（ex-wife）是英语自身用法，法语 é- 不表“前任”。",
+      "examples": [
+        {
+          "en": "export",
+          "fr": "exporter",
+          "cn": "出口",
+          "note": "ex- 向外 + portare 运"
+        },
+        {
+          "en": "extend",
+          "fr": "étendre",
+          "cn": "延伸",
+          "note": "ex- 向外 + tendere 伸"
+        },
+        {
+          "en": "express",
+          "fr": "exprimer",
+          "cn": "表达",
+          "note": "ex- 向外 + premere 压 → 压出"
+        },
+        {
+          "en": "extract",
+          "fr": "extraire",
+          "cn": "提取",
+          "note": "ex- 向外 + trahere 拉"
+        },
+        {
+          "en": "exclude",
+          "fr": "exclure",
+          "cn": "排除",
+          "note": "ex- 向外 + claudere 关"
+        }
+      ]
+    },
+    {
+      "id": "pre",
+      "type": "prefix",
+      "affix": "pre- / pré-",
+      "frAffix": "pré-",
+      "meaning": "在…之前",
+      "intro": "pre- / pré- 表示“在…之前”：prédire（预先说→预测）、préparer（事先准备）。注意 prévenir 在法语是“警告、预防”。",
+      "examples": [
+        {
+          "en": "predict",
+          "fr": "prédire",
+          "cn": "预测",
+          "note": "pre- 之前 + dicere 说"
+        },
+        {
+          "en": "prepare",
+          "fr": "préparer",
+          "cn": "准备",
+          "note": "pre- 之前 + parare 准备"
+        },
+        {
+          "en": "prevent",
+          "fr": "prévenir",
+          "cn": "阻止；预防",
+          "note": "pre- 之前 + venire 来；法语 prévenir＝警告、预防"
+        },
+        {
+          "en": "present",
+          "fr": "présenter",
+          "cn": "呈现；介绍",
+          "note": "pre- 之前 + esse 在 → 放在面前"
+        },
+        {
+          "en": "precede",
+          "fr": "précéder",
+          "cn": "在…之前",
+          "note": "pre- 之前 + cedere 走"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "type": "prefix",
+      "affix": "en- / em-",
+      "frAffix": "en- / em-",
+      "meaning": "使成为、进入",
+      "intro": "en- / em- 表示“使成为、进入”：enrichir（使富有）、embrasser（抱入怀中→拥抱）。",
+      "examples": [
+        {
+          "en": "enrich",
+          "fr": "enrichir",
+          "cn": "使丰富",
+          "note": "en- 使 + riche 富有"
+        },
+        {
+          "en": "employ",
+          "fr": "employer",
+          "cn": "雇用；使用",
+          "note": "en- 使 + plier 折/用；法语 employer＝使用、雇用"
+        },
+        {
+          "en": "embrace",
+          "fr": "embrasser",
+          "cn": "拥抱；接受",
+          "note": "en- 进入 + bras 手臂；法语 embrasser＝拥抱、亲吻"
+        },
+        {
+          "en": "encourage",
+          "fr": "encourager",
+          "cn": "鼓励",
+          "note": "en- 使 + courage 勇气"
+        },
+        {
+          "en": "engage",
+          "fr": "engager",
+          "cn": "参与；雇用；承诺",
+          "note": "en- 使 + gage 抵押/保证"
+        }
+      ]
+    },
+    {
+      "id": "pro",
+      "type": "prefix",
+      "affix": "pro-",
+      "frAffix": "pro-",
+      "meaning": "向前、赞成",
+      "intro": "pro- 表示“向前、赞成”：proposer（放到前面→提议）、promouvoir（向前推→促进）。",
+      "examples": [
+        {
+          "en": "progress",
+          "fr": "progrès",
+          "cn": "进步",
+          "note": "pro- 向前 + gradi 走；法语 progrès 是名词，动词 progresser"
+        },
+        {
+          "en": "proceed",
+          "fr": "procéder",
+          "cn": "继续进行",
+          "note": "pro- 向前 + cedere 走"
+        },
+        {
+          "en": "produce",
+          "fr": "produire",
+          "cn": "生产",
+          "note": "pro- 向前 + ducere 引导"
+        },
+        {
+          "en": "propose",
+          "fr": "proposer",
+          "cn": "提议",
+          "note": "pro- 向前 + ponere 放"
+        },
+        {
+          "en": "promote",
+          "fr": "promouvoir",
+          "cn": "促进；晋升",
+          "note": "pro- 向前 + movere 移动"
+        }
+      ]
+    },
+    {
+      "id": "trans",
+      "type": "prefix",
+      "affix": "trans-",
+      "frAffix": "trans-",
+      "meaning": "跨越",
+      "intro": "trans- 表示“跨越、穿过”：transporter（运过去）、traduire（带过去→翻译）。",
+      "examples": [
+        {
+          "en": "transfer",
+          "fr": "transférer",
+          "cn": "转移",
+          "note": "trans- 跨越 + ferre 带"
+        },
+        {
+          "en": "transport",
+          "fr": "transporter",
+          "cn": "运输",
+          "note": "trans- 跨越 + portare 运"
+        },
+        {
+          "en": "transmit",
+          "fr": "transmettre",
+          "cn": "传送",
+          "note": "trans- 跨越 + mittere 送"
+        },
+        {
+          "en": "transform",
+          "fr": "transformer",
+          "cn": "转变",
+          "note": "trans- 跨越 + forma 形状"
+        },
+        {
+          "en": "translate",
+          "fr": "traduire",
+          "cn": "翻译",
+          "note": "trans- 跨越 + ducere 引导；法语 traduire 有音变"
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "type": "prefix",
+      "affix": "re-",
+      "frAffix": "re- / ré-",
+      "meaning": "再次、重新；向后",
+      "intro": "re- 表示“再次、重新”或“向后”：reconstruire（重建）、réagir（反应）。注意法语 réagir，不是 réacter。",
+      "examples": [
+        {
+          "en": "rebuild",
+          "fr": "rebâtir",
+          "cn": "重建",
+          "note": "re- 再次 + bâtir 建造"
+        },
+        {
+          "en": "reconstruct",
+          "fr": "reconstruire",
+          "cn": "重建、重构",
+          "note": "re- 再次 + construire 建造"
+        },
+        {
+          "en": "reform",
+          "fr": "réformer",
+          "cn": "改革、重造",
+          "note": "re- 重新 + former 形成"
+        },
+        {
+          "en": "replace",
+          "fr": "replacer",
+          "cn": "放回；替换",
+          "note": "re- 放回 + placer 放置；法语 replacer＝放回，remplacer＝替换"
+        },
+        {
+          "en": "react",
+          "fr": "réagir",
+          "cn": "反应",
+          "note": "re- 反过来 + agir 行动；法语 réagir，不是 réacter"
+        }
+      ]
+    },
+    {
+      "id": "tion",
+      "type": "suffix",
+      "affix": "-tion",
+      "frAffix": "-tion",
+      "meaning": "名词化（动作/结果）",
+      "intro": "-tion 把动词变成表示“动作/结果”的名词；英法拼写几乎一一对应（nation, action, attention）。",
+      "examples": [
+        {
+          "en": "nation",
+          "fr": "nation",
+          "cn": "国家；民族",
+          "note": "nascere 出生 + -tion → 出生的人群"
+        },
+        {
+          "en": "action",
+          "fr": "action",
+          "cn": "行动",
+          "note": "agere 做 + -tion"
+        },
+        {
+          "en": "attention",
+          "fr": "attention",
+          "cn": "注意",
+          "note": "ad- 向 + tendere 伸 + -tion"
+        },
+        {
+          "en": "information",
+          "fr": "information",
+          "cn": "信息",
+          "note": "in- 内 + formare 形成 + -tion"
+        },
+        {
+          "en": "education",
+          "fr": "éducation",
+          "cn": "教育",
+          "note": "ex- 出 + ducere 引 + -tion"
+        }
+      ]
+    },
+    {
+      "id": "ment",
+      "type": "suffix",
+      "affix": "-ment",
+      "frAffix": "-ment",
+      "meaning": "名词化（行为/结果）",
+      "intro": "-ment 构成表示行为/结果的名词；注意英语 -ment 与法语 -ment 的拼写差异（government/gouvernement, judgment/jugement）。",
+      "examples": [
+        {
+          "en": "government",
+          "fr": "gouvernement",
+          "cn": "政府",
+          "note": "gouverner 治理 + -ment"
+        },
+        {
+          "en": "movement",
+          "fr": "mouvement",
+          "cn": "运动",
+          "note": "mouvoir 移动 + -ment"
+        },
+        {
+          "en": "treatment",
+          "fr": "traitement",
+          "cn": "治疗；对待",
+          "note": "traiter 处理 + -ment"
+        },
+        {
+          "en": "amusement",
+          "fr": "amusement",
+          "cn": "娱乐",
+          "note": "amuser 使开心 + -ment"
+        },
+        {
+          "en": "judgment",
+          "fr": "jugement",
+          "cn": "判决；判断",
+          "note": "juger 判断 + -ment"
+        }
+      ]
+    },
+    {
+      "id": "able",
+      "type": "suffix",
+      "affix": "-able",
+      "frAffix": "-able",
+      "meaning": "可…的（形容词）",
+      "intro": "-able 表示“可…的”；英法高度对应，注意拼写变化：comfortable → confortable，agreeable → agréable。",
+      "examples": [
+        {
+          "en": "capable",
+          "fr": "capable",
+          "cn": "有能力的",
+          "note": "capere 拿 + -able → 能拿住的"
+        },
+        {
+          "en": "comfortable",
+          "fr": "confortable",
+          "cn": "舒适的",
+          "note": "con- 加强 + fort 强 + -able；注意拼写 com-/con-"
+        },
+        {
+          "en": "acceptable",
+          "fr": "acceptable",
+          "cn": "可接受的",
+          "note": "accepter 接受 + -able"
+        },
+        {
+          "en": "admirable",
+          "fr": "admirable",
+          "cn": "令人钦佩的",
+          "note": "admirer 钦佩 + -able"
+        },
+        {
+          "en": "agreeable",
+          "fr": "agréable",
+          "cn": "令人愉快的",
+          "note": "agréer 同意/使愉快 + -able；拼写差异"
+        }
+      ]
+    },
+    {
+      "id": "ous",
+      "type": "suffix",
+      "affix": "-ous / -eux",
+      "frAffix": "-eux / -euse",
+      "meaning": "充满…的（形容词）",
+      "intro": "英语 -ous 对应法语 -eux（阴性 -euse）：dangerous/dangereux, curious/curieux。",
+      "examples": [
+        {
+          "en": "dangerous",
+          "fr": "dangereux",
+          "cn": "危险的",
+          "note": "danger + -eux"
+        },
+        {
+          "en": "generous",
+          "fr": "généreux",
+          "cn": "慷慨的",
+          "note": "généreux ← genus 出身 → 宽厚"
+        },
+        {
+          "en": "courageous",
+          "fr": "courageux",
+          "cn": "勇敢的",
+          "note": "courage + -eux"
+        },
+        {
+          "en": "curious",
+          "fr": "curieux",
+          "cn": "好奇的",
+          "note": "cura 关心 + -eux → 上心的"
+        },
+        {
+          "en": "precious",
+          "fr": "précieux",
+          "cn": "珍贵的",
+          "note": "prix 价格/价值 + -eux"
+        }
+      ]
+    },
+    {
+      "id": "al",
+      "type": "suffix",
+      "affix": "-al",
+      "frAffix": "-al / -el",
+      "meaning": "形容词/名词",
+      "intro": "-al 构成形容词/名词，英法基本对应：royal/royal, legal/légal, general/général。",
+      "examples": [
+        {
+          "en": "royal",
+          "fr": "royal",
+          "cn": "王室的",
+          "note": "roi 王 + -al"
+        },
+        {
+          "en": "legal",
+          "fr": "légal",
+          "cn": "合法的",
+          "note": "loi 法律 + -al"
+        },
+        {
+          "en": "general",
+          "fr": "général",
+          "cn": "将军；一般的",
+          "note": "genre 种类 + -al"
+        },
+        {
+          "en": "final",
+          "fr": "final",
+          "cn": "最终的",
+          "note": "fin 结束 + -al"
+        },
+        {
+          "en": "national",
+          "fr": "national",
+          "cn": "国家的",
+          "note": "nation + -al"
+        }
+      ]
+    },
+    {
+      "id": "ity",
+      "type": "suffix",
+      "affix": "-ity / -ité",
+      "frAffix": "-ité",
+      "meaning": "性质（名词化）",
+      "intro": "英语 -ity 对应法语 -ité：quality/qualité, liberty/liberté, university/université。",
+      "examples": [
+        {
+          "en": "city",
+          "fr": "cité",
+          "cn": "城市",
+          "note": "cité ← 拉丁 civitas；现代法语城市＝ville"
+        },
+        {
+          "en": "charity",
+          "fr": "charité",
+          "cn": "慈善",
+          "note": "carus 亲爱的 + -ité"
+        },
+        {
+          "en": "quality",
+          "fr": "qualité",
+          "cn": "质量",
+          "note": "qualis 怎样的 + -ité"
+        },
+        {
+          "en": "liberty",
+          "fr": "liberté",
+          "cn": "自由",
+          "note": "liber 自由的 + -ité"
+        },
+        {
+          "en": "university",
+          "fr": "université",
+          "cn": "大学",
+          "note": "universitas + -ité"
+        }
+      ]
+    },
+    {
+      "id": "ance",
+      "type": "suffix",
+      "affix": "-ance",
+      "frAffix": "-ance",
+      "meaning": "状态、性质（名词化）",
+      "intro": "-ance 构成表示状态/性质的名词，英法拼写常相同：importance, distance, patience。",
+      "examples": [
+        {
+          "en": "importance",
+          "fr": "importance",
+          "cn": "重要性",
+          "note": "important + -ance"
+        },
+        {
+          "en": "distance",
+          "fr": "distance",
+          "cn": "距离",
+          "note": "dis- 分开 + stare 站 + -ance"
+        },
+        {
+          "en": "appearance",
+          "fr": "apparence",
+          "cn": "外表；出现",
+          "note": "apparaître + -ance"
+        },
+        {
+          "en": "chance",
+          "fr": "chance",
+          "cn": "机会；运气",
+          "note": "cadere 落下 + -ance"
+        },
+        {
+          "en": "patience",
+          "fr": "patience",
+          "cn": "耐心",
+          "note": "pati 忍受 + -ence/-ance"
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "type": "suffix",
+      "affix": "-age",
+      "frAffix": "-age",
+      "meaning": "集合、动作（名词化）",
+      "intro": "-age 构成表示集合/动作的名词：courage, mariage, village, voyage, langage。",
+      "examples": [
+        {
+          "en": "courage",
+          "fr": "courage",
+          "cn": "勇气",
+          "note": "cœur 心 + -age"
+        },
+        {
+          "en": "marriage",
+          "fr": "mariage",
+          "cn": "婚姻",
+          "note": "marier 结婚 + -age"
+        },
+        {
+          "en": "village",
+          "fr": "village",
+          "cn": "村庄",
+          "note": "villa 庄园 + -age"
+        },
+        {
+          "en": "voyage",
+          "fr": "voyage",
+          "cn": "旅行",
+          "note": "voie 道路 + -age"
+        },
+        {
+          "en": "language",
+          "fr": "langage",
+          "cn": "语言",
+          "note": "langue 舌头/语言 + -age"
+        }
+      ]
+    },
+    {
+      "id": "ee",
+      "type": "suffix",
+      "affix": "-ee / -é",
+      "frAffix": "-é(e)",
+      "meaning": "被…者",
+      "intro": "英语 -ee 多来自法语过去分词 -é：employee/employé, refugee/réfugié；detainee/détenu 是 -u。",
+      "examples": [
+        {
+          "en": "employee",
+          "fr": "employé",
+          "cn": "雇员",
+          "note": "employer 雇用 + -é"
+        },
+        {
+          "en": "refugee",
+          "fr": "réfugié",
+          "cn": "难民",
+          "note": "réfugier 避难 + -é"
+        },
+        {
+          "en": "detainee",
+          "fr": "détenu",
+          "cn": "被拘留者",
+          "note": "détenir 拘留 + -u（注意不是 -é）"
+        },
+        {
+          "en": "nominee",
+          "fr": "nommé",
+          "cn": "被提名人",
+          "note": "nommer 任命 + -é"
+        },
+        {
+          "en": "escapee",
+          "fr": "évadé",
+          "cn": "逃亡者",
+          "note": "évader 逃跑 + -é"
+        }
+      ]
+    },
+    {
+      "id": "ism",
+      "type": "suffix",
+      "affix": "-ism / -isme",
+      "frAffix": "-isme",
+      "meaning": "主义、学说",
+      "intro": "英语 -ism 对应法语 -isme：tourisme, capitalisme, socialisme, réalisme, optimisme。",
+      "examples": [
+        {
+          "en": "tourism",
+          "fr": "tourisme",
+          "cn": "旅游",
+          "note": "tour 环游 + -isme"
+        },
+        {
+          "en": "capitalism",
+          "fr": "capitalisme",
+          "cn": "资本主义",
+          "note": "capital + -isme"
+        },
+        {
+          "en": "socialism",
+          "fr": "socialisme",
+          "cn": "社会主义",
+          "note": "social + -isme"
+        },
+        {
+          "en": "realism",
+          "fr": "réalisme",
+          "cn": "现实主义",
+          "note": "réel + -isme"
+        },
+        {
+          "en": "optimism",
+          "fr": "optimisme",
+          "cn": "乐观主义",
+          "note": "optimus 最好 + -isme"
+        }
+      ]
+    },
+    {
+      "id": "fy",
+      "type": "suffix",
+      "affix": "-fy / -fier",
+      "frAffix": "-fier",
+      "meaning": "使…化",
+      "intro": "英语 -fy 对应法语 -fier：simplifier, vérifier, purifier, justifier, modifier。",
+      "examples": [
+        {
+          "en": "simplify",
+          "fr": "simplifier",
+          "cn": "简化",
+          "note": "simple + -ifier"
+        },
+        {
+          "en": "verify",
+          "fr": "vérifier",
+          "cn": "核实",
+          "note": "vrai 真 + -ifier"
+        },
+        {
+          "en": "purify",
+          "fr": "purifier",
+          "cn": "净化",
+          "note": "pur + -ifier"
+        },
+        {
+          "en": "justify",
+          "fr": "justifier",
+          "cn": "证明正当",
+          "note": "juste + -ifier"
+        },
+        {
+          "en": "modify",
+          "fr": "modifier",
+          "cn": "修改",
+          "note": "modus 方式 + -ifier"
+        }
+      ]
+    },
+    {
+      "id": "ize",
+      "type": "suffix",
+      "affix": "-ize / -iser",
+      "frAffix": "-iser",
+      "meaning": "使…化",
+      "intro": "英语 -ize 对应法语 -iser：organiser, réaliser, moderniser, autoriser, analyser。注意法语 réaliser 不表“意识到”。",
+      "examples": [
+        {
+          "en": "organize",
+          "fr": "organiser",
+          "cn": "组织",
+          "note": "organe + -iser"
+        },
+        {
+          "en": "realize",
+          "fr": "réaliser",
+          "cn": "实现；意识到",
+          "note": "réel + -iser；法语 réaliser 不表“意识到”"
+        },
+        {
+          "en": "modernize",
+          "fr": "moderniser",
+          "cn": "使现代化",
+          "note": "moderne + -iser"
+        },
+        {
+          "en": "authorize",
+          "fr": "autoriser",
+          "cn": "授权",
+          "note": "autorité + -iser"
+        },
+        {
+          "en": "analyze",
+          "fr": "analyser",
+          "cn": "分析",
+          "note": "analyse + -er"
+        }
+      ]
+    }
+  ],
+  "narratives": [
+    {
+      "id": "n1",
+      "stage": "诺曼征服",
+      "year": "1066",
+      "title": "诺曼征服（1066）",
+      "subtitle": "",
+      "text": "1066 年，诺曼底公爵威廉在黑斯廷斯战役中击败英王哈罗德，加冕为英格兰国王，史称诺曼征服。此后近三百年，在英伦三岛的土地上，三语并存：上层社会（如宫廷、贵族、僧侣、政府人员、法院和学校等）都使用法语和拉丁语，以示高贵和典雅。英语则沦为英国没有受过教育的人们的语言，而这种语言上的分化正是社会结构的投影。使用法语和英语主要成了区分社会地位的标志，而不是判断民族所属的方法。此时借词的方向是由法国指向英国：约一万个法语词在这一时期涌入英语。词汇留下了证据：田里养牛的人说 ox、sheep、pig，餐桌上吃肉的贵族说 beef（bœuf）、mutton（mouton）、pork（porc）；法庭上是 justice、jury、judge；王座上是 crown（couronne）与 throne（trône）；议事厅里是 parliament（parlement）。",
+      "keywords": [
+        {
+          "word": "beef",
+          "en": "beef",
+          "fr": "bœuf",
+          "note": "牛肉（活牛英语说 ox/cow，盘中肉说法语）"
+        },
+        {
+          "word": "justice",
+          "en": "justice",
+          "fr": "justice",
+          "note": "司法、正义（法语借词）"
+        },
+        {
+          "word": "crown",
+          "en": "crown",
+          "fr": "couronne",
+          "note": "王冠、王位"
+        },
+        {
+          "word": "parliament",
+          "en": "parliament",
+          "fr": "parlement",
+          "note": "议会 ← parler（说话）"
+        },
+        {
+          "word": "throne",
+          "en": "throne",
+          "fr": "trône",
+          "note": "王位"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "stage": "英法百年战争",
+      "year": "1204–1453",
+      "title": "英法百年战争（1204–1453）",
+      "subtitle": "两种国家主体性的确立",
+      "text": "1204 年，约翰王丢失诺曼底，英法王室的关系就此断裂；1337 年爆发的百年战争更让法语成了“敌国的语言”。借词的浪潮由此戛然而止：1362 年英国《法庭辩护法令》（Statute of Pleading）规定法庭改用英语，1399 年亨利四世成为诺曼征服后首位以英语为母语的国王，英语也逐渐升格为民族语言，成为了英国人引以为傲的身份标识。法国的国家认同也在百年战争中凝聚：英格兰的长期占领与对奥尔良的围困，激起了“驱逐英格兰人、保卫法兰西”的共同情感；1429 年圣女贞德护送查理七世到兰斯加冕，成为凝聚全民族的精神象征；1453 年法国收复除加莱外的全部领土，为近代中央集权的民族国家奠定了基础。两种语言从此各奔前程，却留下大量形近而义异的词：actuellement 不是 actually，librairie 不是 library。这就是“假兄弟”（faux amis）的由来。",
+      "keywords": [
+        {
+          "word": "faux amis",
+          "en": "false friends",
+          "fr": "faux amis",
+          "note": "假兄弟：形近而义异的词"
+        },
+        {
+          "word": "actuellement",
+          "en": "actually",
+          "fr": "actuellement",
+          "note": "法语＝目前；英语＝实际上"
+        },
+        {
+          "word": "librairie",
+          "en": "library",
+          "fr": "librairie",
+          "note": "法语＝书店；英语＝图书馆"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "stage": "现代世界",
+      "year": "1945–今",
+      "title": "现代世界（1945–今）",
+      "subtitle": "英语霸权与法语的抵抗",
+      "text": "二战后，英语取代法语成为国际通用语，现代法语迎来第二次大规模借词潮——只是方向由英语到法语。年轻人由于经常浏览全球性社交媒体而放弃了一些法语中原有的词，换成了更加常用的英语，如 email、week-end、shopping，只不过带上了“法兰西口音”（不是乳法），词汇、用语、发音，英语的影响无处不在。面对“英语霸权”，法语没有坐以待毙：法兰西学士院每年都会编纂新词；《图邦法》要求公共场合使用法语。官方造出 courriel（电子邮件）、ordinateur（计算机）、logiciel（软件）、télécharger（下载）。有的成功了，全法通用；有的失败至今无人问津。",
+      "keywords": [
+        {
+          "word": "email",
+          "en": "email",
+          "fr": "courriel",
+          "note": "官方推荐词 courriel，民间照说 email"
+        },
+        {
+          "word": "ordinateur",
+          "en": "computer",
+          "fr": "ordinateur",
+          "note": "官方造词成功例（1955）"
+        },
+        {
+          "word": "logiciel",
+          "en": "software",
+          "fr": "logiciel",
+          "note": "官方造词成功例"
+        },
+        {
+          "word": "week-end",
+          "en": "week-end",
+          "fr": "fin de semaine",
+          "note": "官方推荐 fin de semaine，民间照说 week-end"
+        }
+      ]
+    }
+  ],
+  "fauxAmis": [
+    {
+      "id": "faux:librairie",
+      "level": 1,
+      "fr": "librairie",
+      "fr_meaning": "书店",
+      "en": "library",
+      "en_meaning": "图书馆",
+      "note": "法语 librairie＝书店；英语 library＝图书馆。",
+      "example_fr": "J'achète mes livres dans cette librairie.",
+      "example_zh": "我在这家书店买书。"
+    },
+    {
+      "id": "faux:entrée",
+      "level": 1,
+      "fr": "entrée",
+      "fr_meaning": "入口；前菜",
+      "en": "entrée",
+      "en_meaning": "（美式）主菜",
+      "note": "法语 entrée＝入口/前菜；英语 entrée（美式）＝主菜。",
+      "example_fr": "L'entrée du musée est gratuite le dimanche.",
+      "example_zh": "博物馆周日免费入场。"
+    },
+    {
+      "id": "faux:issue",
+      "level": 1,
+      "fr": "issue",
+      "fr_meaning": "出口；出路；结局",
+      "en": "issue",
+      "en_meaning": "问题；议题；发行",
+      "note": "法语 issue＝出口/结局；英语 issue＝问题/议题。",
+      "example_fr": "Nous cherchons une issue de secours.",
+      "example_zh": "我们在找安全出口。"
+    },
+    {
+      "id": "faux:terrifiant",
+      "level": 1,
+      "fr": "terrifiant",
+      "fr_meaning": "令人恐惧的",
+      "en": "terrific",
+      "en_meaning": "极好的；了不起的",
+      "note": "法语 terrifiant＝可怕的；英语 terrific＝极好的。",
+      "example_fr": "Ce film d'horreur est terrifiant.",
+      "example_zh": "这部恐怖片令人恐惧。"
+    },
+    {
+      "id": "faux:actuellement",
+      "level": 1,
+      "fr": "actuellement",
+      "fr_meaning": "目前；现在",
+      "en": "actually",
+      "en_meaning": "实际上",
+      "note": "法语 actuellement＝目前；英语 actually＝实际上。",
+      "example_fr": "Actuellement, elle travaille à Paris.",
+      "example_zh": "目前，她在巴黎工作。"
+    },
+    {
+      "id": "faux:éventuellement",
+      "level": 1,
+      "fr": "éventuellement",
+      "fr_meaning": "可能；也许",
+      "en": "eventually",
+      "en_meaning": "最终；最后",
+      "note": "法语 éventuellement＝可能；英语 eventually＝最终。",
+      "example_fr": "Éventuellement, nous pourrions partir plus tôt.",
+      "example_zh": "也许我们可以早点出发。"
+    },
+    {
+      "id": "faux:sensible",
+      "level": 1,
+      "fr": "sensible",
+      "fr_meaning": "敏感的",
+      "en": "sensible",
+      "en_meaning": "明智的；理智的",
+      "note": "法语 sensible＝敏感的；英语 sensible＝明智的。",
+      "example_fr": "Elle est très sensible aux critiques.",
+      "example_zh": "她对批评很敏感。"
+    },
+    {
+      "id": "faux:déception",
+      "level": 1,
+      "fr": "déception",
+      "fr_meaning": "失望",
+      "en": "deception",
+      "en_meaning": "欺骗",
+      "note": "法语 déception＝失望；英语 deception＝欺骗。",
+      "example_fr": "Sa réaction a été une grande déception.",
+      "example_zh": "他的反应让人大失所望。"
+    },
+    {
+      "id": "faux:attendre",
+      "level": 1,
+      "fr": "attendre",
+      "fr_meaning": "等待",
+      "en": "attend",
+      "en_meaning": "参加；出席",
+      "note": "法语 attendre＝等待；英语 attend＝参加/出席。",
+      "example_fr": "J'attends le bus depuis dix minutes.",
+      "example_zh": "我等公交车已经十分钟了。"
+    },
+    {
+      "id": "faux:demander",
+      "level": 1,
+      "fr": "demander",
+      "fr_meaning": "询问；请求",
+      "en": "demand",
+      "en_meaning": "要求；强求",
+      "note": "法语 demander＝询问/请求；英语 demand＝要求。",
+      "example_fr": "Il m'a demandé le chemin.",
+      "example_zh": "他向我问路。"
+    },
+    {
+      "id": "faux:ignorer",
+      "level": 2,
+      "fr": "ignorer",
+      "fr_meaning": "不知道；未意识到",
+      "en": "ignore",
+      "en_meaning": "不理睬；忽视",
+      "note": "法语 ignorer＝不知道；英语 ignore＝忽视。",
+      "example_fr": "J'ignore pourquoi il est parti.",
+      "example_zh": "我不知道他为什么走了。"
+    },
+    {
+      "id": "faux:location",
+      "level": 2,
+      "fr": "location",
+      "fr_meaning": "租赁",
+      "en": "location",
+      "en_meaning": "位置",
+      "note": "法语 location＝租赁；英语 location＝位置。",
+      "example_fr": "La location de cet appartement est mensuelle.",
+      "example_zh": "这套公寓按月出租。"
+    },
+    {
+      "id": "faux:car",
+      "level": 2,
+      "fr": "car",
+      "fr_meaning": "因为；长途汽车",
+      "en": "car",
+      "en_meaning": "小汽车",
+      "note": "法语 car＝因为（连词）；英语 car＝小汽车。",
+      "example_fr": "Je reste ici car il pleut.",
+      "example_zh": "我留在这里，因为下雨了。"
+    },
+    {
+      "id": "faux:pain",
+      "level": 2,
+      "fr": "pain",
+      "fr_meaning": "面包",
+      "en": "pain",
+      "en_meaning": "疼痛",
+      "note": "法语 pain＝面包；英语 pain＝疼痛。",
+      "example_fr": "Je voudrais un pain au chocolat.",
+      "example_zh": "我想要一个巧克力面包。"
+    },
+    {
+      "id": "faux:chat",
+      "level": 2,
+      "fr": "chat",
+      "fr_meaning": "猫",
+      "en": "chat",
+      "en_meaning": "聊天",
+      "note": "法语 chat＝猫；英语 chat＝聊天。",
+      "example_fr": "Le chat dort sur le canapé.",
+      "example_zh": "猫在沙发上睡觉。"
+    },
+    {
+      "id": "faux:coin",
+      "level": 2,
+      "fr": "coin",
+      "fr_meaning": "角落",
+      "en": "coin",
+      "en_meaning": "硬币",
+      "note": "法语 coin＝角落；英语 coin＝硬币。",
+      "example_fr": "La boulangerie est au coin de la rue.",
+      "example_zh": "面包店在街角。"
+    },
+    {
+      "id": "faux:journée",
+      "level": 2,
+      "fr": "journée",
+      "fr_meaning": "一天；白天的时段",
+      "en": "journey",
+      "en_meaning": "旅程",
+      "note": "法语 journée＝一天；英语 journey＝旅程（实源于古法语 journée）。",
+      "example_fr": "Bonne journée !",
+      "example_zh": "祝你有美好的一天！"
+    },
+    {
+      "id": "faux:prétendre",
+      "level": 2,
+      "fr": "prétendre",
+      "fr_meaning": "声称；主张",
+      "en": "pretend",
+      "en_meaning": "假装",
+      "note": "法语 prétendre＝声称；英语 pretend＝假装。",
+      "example_fr": "Il prétend être malade.",
+      "example_zh": "他声称自己病了。"
+    },
+    {
+      "id": "faux:rester",
+      "level": 2,
+      "fr": "rester",
+      "fr_meaning": "留下；停留",
+      "en": "rest",
+      "en_meaning": "休息",
+      "note": "法语 rester＝留下；英语 rest＝休息。",
+      "example_fr": "Je reste à la maison ce soir.",
+      "example_zh": "今晚我留在家里。"
+    },
+    {
+      "id": "faux:blesser",
+      "level": 2,
+      "fr": "blesser",
+      "fr_meaning": "伤害",
+      "en": "bless",
+      "en_meaning": "祝福",
+      "note": "法语 blesser＝伤害；英语 bless＝祝福。",
+      "example_fr": "Je ne veux pas te blesser.",
+      "example_zh": "我不想伤害你。"
+    },
+    {
+      "id": "faux:avertir",
+      "level": 3,
+      "fr": "avertir",
+      "fr_meaning": "通知；警告",
+      "en": "avert",
+      "en_meaning": "避免；防止",
+      "note": "法语 avertir＝通知/警告；英语 avert＝避免。",
+      "example_fr": "Merci de nous avertir de votre arrivée.",
+      "example_zh": "请通知我们你何时到达。"
+    },
+    {
+      "id": "faux:stage",
+      "level": 3,
+      "fr": "stage",
+      "fr_meaning": "实习；实习期",
+      "en": "stage",
+      "en_meaning": "舞台；阶段",
+      "note": "法语 stage＝实习；英语 stage＝舞台/阶段。",
+      "example_fr": "Elle fait un stage dans une banque.",
+      "example_zh": "她在一家银行实习。"
+    },
+    {
+      "id": "faux:résumer",
+      "level": 3,
+      "fr": "résumer",
+      "fr_meaning": "总结",
+      "en": "resume",
+      "en_meaning": "恢复；继续",
+      "note": "法语 résumer＝总结；英语 resume＝恢复/继续。",
+      "example_fr": "Peux-tu résumer le film en trois phrases ?",
+      "example_zh": "你能用三句话总结这部电影吗？"
+    },
+    {
+      "id": "faux:versatile",
+      "level": 3,
+      "fr": "versatile",
+      "fr_meaning": "反复无常；多变",
+      "en": "versatile",
+      "en_meaning": "多才多艺的",
+      "note": "法语 versatile＝反复无常的；英语 versatile＝多才多艺的。",
+      "example_fr": "Il est très versatile : il change d'avis chaque jour.",
+      "example_zh": "他很多变，每天都改变主意。"
+    },
+    {
+      "id": "faux:lecture",
+      "level": 3,
+      "fr": "lecture",
+      "fr_meaning": "阅读",
+      "en": "lecture",
+      "en_meaning": "讲座；演讲",
+      "note": "法语 lecture＝阅读；英语 lecture＝讲座。",
+      "example_fr": "La lecture est mon passe-temps préféré.",
+      "example_zh": "阅读是我最喜欢的消遣。"
+    },
+    {
+      "id": "faux:journal",
+      "level": 3,
+      "fr": "journal",
+      "fr_meaning": "报纸",
+      "en": "journal",
+      "en_meaning": "日记；期刊",
+      "note": "法语 journal＝报纸；英语 journal＝日记/期刊。",
+      "example_fr": "Mon père lit le journal chaque matin.",
+      "example_zh": "我父亲每天早上读报纸。"
+    },
+    {
+      "id": "faux:sympathique",
+      "level": 3,
+      "fr": "sympathique",
+      "fr_meaning": "讨人喜欢的；友善的",
+      "en": "sympathetic",
+      "en_meaning": "同情的",
+      "note": "法语 sympathique＝友善的；英语 sympathetic＝同情的。",
+      "example_fr": "Ton collègue est très sympathique.",
+      "example_zh": "你的同事很友善。"
+    },
+    {
+      "id": "faux:actuel",
+      "level": 3,
+      "fr": "actuel",
+      "fr_meaning": "当前的；眼下的",
+      "en": "actual",
+      "en_meaning": "真实的；实际的",
+      "note": "法语 actuel＝当前的；英语 actual＝实际的。",
+      "example_fr": "Le prix actuel est trop élevé.",
+      "example_zh": "目前的价格太高了。"
+    },
+    {
+      "id": "faux:assister-a",
+      "level": 3,
+      "fr": "assister à",
+      "fr_meaning": "出席；参加",
+      "en": "assist",
+      "en_meaning": "帮助；协助",
+      "note": "法语 assister à＝出席/参加；英语 assist＝帮助。",
+      "example_fr": "Nous allons assister à une conférence demain.",
+      "example_zh": "我们明天要去参加一场讲座。"
+    },
+    {
+      "id": "faux:four",
+      "level": 3,
+      "fr": "four",
+      "fr_meaning": "烤炉",
+      "en": "four",
+      "en_meaning": "四",
+      "note": "法语 four＝烤炉；英语 four＝四。",
+      "example_fr": "Le rôti est dans le four.",
+      "example_zh": "烤肉在烤炉里。"
+    },
+    {
+      "id": "faux:gentil",
+      "level": 4,
+      "fr": "gentil",
+      "fr_meaning": "善良的；友好的",
+      "en": "gentle",
+      "en_meaning": "温柔的；文雅的",
+      "note": "法语 gentil＝友善的；英语 gentle＝温柔的。",
+      "example_fr": "C'est très gentil de ta part.",
+      "example_zh": "你这样做真是太好了。"
+    },
+    {
+      "id": "faux:habit",
+      "level": 4,
+      "fr": "habit",
+      "fr_meaning": "（旧用法）衣服",
+      "en": "habit",
+      "en_meaning": "习惯",
+      "note": "法语 habit＝衣服（较正式/旧用法）；英语 habit＝习惯。",
+      "example_fr": "Il porte un habit élégant pour la cérémonie.",
+      "example_zh": "他穿着优雅的衣服参加仪式。"
+    },
+    {
+      "id": "faux:injure",
+      "level": 4,
+      "fr": "injure",
+      "fr_meaning": "辱骂；侮辱",
+      "en": "injure",
+      "en_meaning": "伤害；使受伤",
+      "note": "法语 injure＝辱骂；英语 injure＝伤害。",
+      "example_fr": "Il l'a insulté en lui lançant des injures.",
+      "example_zh": "他辱骂了他，朝他抛出一连串侮辱。"
+    },
+    {
+      "id": "faux:large",
+      "level": 4,
+      "fr": "large",
+      "fr_meaning": "宽的；宽松的",
+      "en": "large",
+      "en_meaning": "（尺寸）大的",
+      "note": "法语 large＝宽的；英语 large＝大的。",
+      "example_fr": "Cette rue est très large.",
+      "example_zh": "这条街很宽。"
+    },
+    {
+      "id": "faux:libraire",
+      "level": 4,
+      "fr": "libraire",
+      "fr_meaning": "书商",
+      "en": "librarian",
+      "en_meaning": "图书管理员",
+      "note": "法语 libraire＝书商；英语 librarian＝图书管理员。",
+      "example_fr": "Le libraire m'a recommandé ce roman.",
+      "example_zh": "书商向我推荐了这本小说。"
+    },
+    {
+      "id": "faux:monnaie",
+      "level": 4,
+      "fr": "monnaie",
+      "fr_meaning": "零钱；货币",
+      "en": "money",
+      "en_meaning": "钱",
+      "note": "法语 monnaie＝零钱/货币；英语 money＝钱。",
+      "example_fr": "Vous avez de la monnaie pour dix euros ?",
+      "example_zh": "你有十欧元的零钱吗？"
+    },
+    {
+      "id": "faux:raisin",
+      "level": 4,
+      "fr": "raisin",
+      "fr_meaning": "葡萄",
+      "en": "raisin",
+      "en_meaning": "葡萄干",
+      "note": "法语 raisin＝葡萄；英语 raisin＝葡萄干。",
+      "example_fr": "J'achète du raisin au marché.",
+      "example_zh": "我在市场买葡萄。"
+    },
+    {
+      "id": "faux:sale",
+      "level": 4,
+      "fr": "sale",
+      "fr_meaning": "脏的",
+      "en": "sale",
+      "en_meaning": "出售；销售",
+      "note": "法语 sale＝脏的；英语 sale＝出售。",
+      "example_fr": "Tes chaussures sont très sales.",
+      "example_zh": "你的鞋子很脏。"
+    },
+    {
+      "id": "faux:magasin",
+      "level": 4,
+      "fr": "magasin",
+      "fr_meaning": "商店",
+      "en": "magazine",
+      "en_meaning": "杂志",
+      "note": "法语 magasin＝商店；英语 magazine＝杂志。",
+      "example_fr": "Ce magasin ferme à vingt heures.",
+      "example_zh": "这家商店晚上八点关门。"
+    },
+    {
+      "id": "faux:collège",
+      "level": 4,
+      "fr": "collège",
+      "fr_meaning": "初中",
+      "en": "college",
+      "en_meaning": "大学；学院",
+      "note": "法语 collège＝初中；英语 college＝大学/学院。",
+      "example_fr": "Mon frère entre au collège cette année.",
+      "example_zh": "我弟弟今年上初中。"
+    },
+    {
+      "id": "faux:basket",
+      "level": 5,
+      "fr": "basket",
+      "fr_meaning": "运动鞋（常用复数 baskets）",
+      "en": "basket",
+      "en_meaning": "篮子；篮球筐",
+      "note": "法语 baskets＝运动鞋；英语 basket＝篮子。",
+      "example_fr": "Il porte des baskets blanches.",
+      "example_zh": "他穿着白色运动鞋。"
+    },
+    {
+      "id": "faux:cadre",
+      "level": 5,
+      "fr": "cadre",
+      "fr_meaning": "高管；框架",
+      "en": "cadre",
+      "en_meaning": "骨干；干部",
+      "note": "法语 cadre＝高管/框架；英语 cadre＝骨干/干部。",
+      "example_fr": "Elle est cadre dans une entreprise internationale.",
+      "example_zh": "她是一家跨国公司的高管。"
+    },
+    {
+      "id": "faux:cave",
+      "level": 5,
+      "fr": "cave",
+      "fr_meaning": "地窖；酒窖",
+      "en": "cave",
+      "en_meaning": "洞穴",
+      "note": "法语 cave＝地窖；英语 cave＝洞穴。",
+      "example_fr": "Nous gardons le vin dans la cave.",
+      "example_zh": "我们把酒放在地窖里。"
+    },
+    {
+      "id": "faux:circulation",
+      "level": 5,
+      "fr": "circulation",
+      "fr_meaning": "交通；流通",
+      "en": "circulation",
+      "en_meaning": "循环；发行量",
+      "note": "法语 circulation＝交通/流通；英语 circulation＝循环/发行量。",
+      "example_fr": "La circulation est difficile à cinq heures.",
+      "example_zh": "五点钟交通很拥堵。"
+    },
+    {
+      "id": "faux:commande",
+      "level": 5,
+      "fr": "commande",
+      "fr_meaning": "订单；订货",
+      "en": "command",
+      "en_meaning": "命令；指挥",
+      "note": "法语 commande＝订单；英语 command＝命令。",
+      "example_fr": "J'ai passé une commande en ligne.",
+      "example_zh": "我在网上下了一单。"
+    },
+    {
+      "id": "faux:contrôle",
+      "level": 5,
+      "fr": "contrôle",
+      "fr_meaning": "检查；检验",
+      "en": "control",
+      "en_meaning": "控制；支配",
+      "note": "法语 contrôle＝检查；英语 control＝控制。",
+      "example_fr": "La police fait un contrôle routier.",
+      "example_zh": "警察在进行道路检查。"
+    },
+    {
+      "id": "faux:corps",
+      "level": 5,
+      "fr": "corps",
+      "fr_meaning": "身体",
+      "en": "corps",
+      "en_meaning": "军团；团体",
+      "note": "法语 corps＝身体；英语 corps＝军团/团体。",
+      "example_fr": "Le corps humain est fascinant.",
+      "example_zh": "人体非常奇妙。"
+    },
+    {
+      "id": "faux:course",
+      "level": 5,
+      "fr": "course",
+      "fr_meaning": "赛跑；购物（faire les courses）",
+      "en": "course",
+      "en_meaning": "课程；过程",
+      "note": "法语 course＝赛跑/购物；英语 course＝课程/过程。",
+      "example_fr": "Je vais faire les courses ce soir.",
+      "example_zh": "我今晚去买东西。"
+    },
+    {
+      "id": "faux:décevoir",
+      "level": 5,
+      "fr": "décevoir",
+      "fr_meaning": "使失望",
+      "en": "deceive",
+      "en_meaning": "欺骗",
+      "note": "法语 décevoir＝使失望；英语 deceive＝欺骗。",
+      "example_fr": "Je ne veux pas te décevoir.",
+      "example_zh": "我不想让你失望。"
+    },
+    {
+      "id": "faux:défendre",
+      "level": 5,
+      "fr": "défendre",
+      "fr_meaning": "禁止；保卫",
+      "en": "defend",
+      "en_meaning": "防御；辩护",
+      "note": "法语 défendre＝禁止/保卫；英语 defend＝防御/辩护。",
+      "example_fr": "Il est défendu de fumer ici.",
+      "example_zh": "这里禁止吸烟。"
+    },
+    {
+      "id": "faux:embrasser",
+      "level": 6,
+      "fr": "embrasser",
+      "fr_meaning": "亲吻；拥抱",
+      "en": "embrace",
+      "en_meaning": "拥抱；接受",
+      "note": "法语 embrasser＝亲吻/拥抱；英语 embrace＝拥抱/接受。",
+      "example_fr": "Elle embrasse ses enfants avant de partir.",
+      "example_zh": "她出门前亲吻孩子。"
+    },
+    {
+      "id": "faux:émission",
+      "level": 6,
+      "fr": "émission",
+      "fr_meaning": "（广播电视）节目；发射",
+      "en": "emission",
+      "en_meaning": "排放；散发",
+      "note": "法语 émission＝节目/发射；英语 emission＝排放。",
+      "example_fr": "Cette émission passe tous les jeudis soir.",
+      "example_zh": "这个节目每周四晚上播出。"
+    },
+    {
+      "id": "faux:ennuyer",
+      "level": 6,
+      "fr": "ennuyer",
+      "fr_meaning": "使厌烦；使无聊",
+      "en": "annoy",
+      "en_meaning": "惹恼；使恼怒",
+      "note": "法语 ennuyer＝使无聊/使厌烦；英语 annoy＝惹恼。",
+      "example_fr": "Ce long discours va nous ennuyer.",
+      "example_zh": "这段冗长的演讲会让我们觉得无聊。"
+    },
+    {
+      "id": "faux:essayer",
+      "level": 6,
+      "fr": "essayer",
+      "fr_meaning": "尝试",
+      "en": "essay",
+      "en_meaning": "文章；论文",
+      "note": "法语 essayer＝尝试；英语 essay＝文章。",
+      "example_fr": "Tu devrais essayer cette veste.",
+      "example_zh": "你应该试试这件外套。"
+    },
+    {
+      "id": "faux:formation",
+      "level": 6,
+      "fr": "formation",
+      "fr_meaning": "培训；教育",
+      "en": "formation",
+      "en_meaning": "形成；编队",
+      "note": "法语 formation＝培训/教育；英语 formation＝形成/编队。",
+      "example_fr": "Elle suit une formation de trois mois.",
+      "example_zh": "她在参加为期三个月的培训。"
+    },
+    {
+      "id": "faux:formidable",
+      "level": 6,
+      "fr": "formidable",
+      "fr_meaning": "极好的；了不起的",
+      "en": "formidable",
+      "en_meaning": "可怕的；令人敬畏的",
+      "note": "法语 formidable＝极好的；英语 formidable＝可怕的/令人敬畏的。",
+      "example_fr": "Ce concert était formidable !",
+      "example_zh": "这场音乐会太棒了！"
+    },
+    {
+      "id": "faux:inconvénient",
+      "level": 6,
+      "fr": "inconvénient",
+      "fr_meaning": "缺点；不便",
+      "en": "inconvenient",
+      "en_meaning": "不方便的",
+      "note": "法语 inconvénient＝缺点/不便；英语 inconvenient＝不方便的。",
+      "example_fr": "Le seul inconvénient est le prix.",
+      "example_zh": "唯一的缺点是价格。"
+    },
+    {
+      "id": "faux:inscription",
+      "level": 6,
+      "fr": "inscription",
+      "fr_meaning": "报名；注册；铭文",
+      "en": "inscription",
+      "en_meaning": "铭文；题词",
+      "note": "法语 inscription＝报名/注册（也有铭文义）；英语 inscription＝铭文。",
+      "example_fr": "L'inscription au cours est ouverte jusqu'à vendredi.",
+      "example_zh": "课程报名开放到周五。"
+    },
+    {
+      "id": "faux:maison",
+      "level": 6,
+      "fr": "maison",
+      "fr_meaning": "房子",
+      "en": "mansion",
+      "en_meaning": "豪宅；大厦",
+      "note": "法语 maison＝房子；英语 mansion＝豪宅。",
+      "example_fr": "Ils ont acheté une maison près de la mer.",
+      "example_zh": "他们在海边买了一栋房子。"
+    },
+    {
+      "id": "faux:marque",
+      "level": 6,
+      "fr": "marque",
+      "fr_meaning": "品牌；标记",
+      "en": "mark",
+      "en_meaning": "记号；分数",
+      "note": "法语 marque＝品牌/标记；英语 mark＝记号/分数。",
+      "example_fr": "Quelle marque de téléphone utilisez-vous ?",
+      "example_zh": "您用的是什么牌子的手机？"
+    },
+    {
+      "id": "faux:matériel",
+      "level": 7,
+      "fr": "matériel",
+      "fr_meaning": "设备；器材",
+      "en": "material",
+      "en_meaning": "材料；原料",
+      "note": "法语 matériel＝设备；英语 material＝材料。",
+      "example_fr": "Le matériel informatique est installé dans la salle.",
+      "example_zh": "电脑设备已经安装在大厅里。"
+    },
+    {
+      "id": "faux:merci",
+      "level": 7,
+      "fr": "merci",
+      "fr_meaning": "谢谢",
+      "en": "mercy",
+      "en_meaning": "仁慈；怜悯",
+      "note": "法语 merci＝谢谢；英语 mercy＝仁慈/怜悯。",
+      "example_fr": "Merci beaucoup pour votre aide.",
+      "example_zh": "非常感谢您的帮助。"
+    },
+    {
+      "id": "faux:mode",
+      "level": 7,
+      "fr": "mode",
+      "fr_meaning": "时尚；流行",
+      "en": "mode",
+      "en_meaning": "模式；方式",
+      "note": "法语 mode＝时尚/流行；英语 mode＝模式/方式。",
+      "example_fr": "La mode change chaque saison.",
+      "example_zh": "时尚每季都在变。"
+    },
+    {
+      "id": "faux:occasion",
+      "level": 7,
+      "fr": "occasion",
+      "fr_meaning": "机会；便宜货；二手",
+      "en": "occasion",
+      "en_meaning": "场合；时机",
+      "note": "法语 occasion＝机会/二手（d'occasion）；英语 occasion＝场合/时机。",
+      "example_fr": "J'ai trouvé cette veste d'occasion.",
+      "example_zh": "我找到了这件二手外套。"
+    },
+    {
+      "id": "faux:pièce",
+      "level": 7,
+      "fr": "pièce",
+      "fr_meaning": "房间；硬币；剧本",
+      "en": "piece",
+      "en_meaning": "一块；一件；碎片",
+      "note": "法语 pièce＝房间/硬币/剧本；英语 piece＝一块/一件。",
+      "example_fr": "Il y a trois pièces dans cet appartement.",
+      "example_zh": "这套公寓有三个房间。"
+    },
+    {
+      "id": "faux:propre",
+      "level": 7,
+      "fr": "propre",
+      "fr_meaning": "干净的；自己的",
+      "en": "proper",
+      "en_meaning": "适当的；正确的",
+      "note": "法语 propre＝干净的/自己的；英语 proper＝适当的。",
+      "example_fr": "Ma chambre est toujours propre.",
+      "example_zh": "我的房间总是很干净。"
+    },
+    {
+      "id": "faux:quitter",
+      "level": 7,
+      "fr": "quitter",
+      "fr_meaning": "离开；辞别",
+      "en": "quit",
+      "en_meaning": "停止；辞职",
+      "note": "法语 quitter＝离开（某地/某人）；英语 quit＝停止/辞职。",
+      "example_fr": "Il quitte l'entreprise à la fin du mois.",
+      "example_zh": "他月底离开公司。"
+    },
+    {
+      "id": "faux:roman",
+      "level": 7,
+      "fr": "roman",
+      "fr_meaning": "小说",
+      "en": "Roman",
+      "en_meaning": "罗马的；罗马人",
+      "note": "法语 roman＝小说；英语 Roman＝罗马的/罗马人。",
+      "example_fr": "Ce roman se passe en France.",
+      "example_zh": "这本小说发生在法国。"
+    },
+    {
+      "id": "faux:siège",
+      "level": 7,
+      "fr": "siège",
+      "fr_meaning": "座位；总部；围困",
+      "en": "siege",
+      "en_meaning": "围困；围攻",
+      "note": "法语 siège＝座位/总部（也有围困义）；英语 siege＝围困。",
+      "example_fr": "Le siège de l'entreprise est à Lyon.",
+      "example_zh": "公司总部在里昂。"
+    },
+    {
+      "id": "faux:veste",
+      "level": 7,
+      "fr": "veste",
+      "fr_meaning": "夹克；外套",
+      "en": "vest",
+      "en_meaning": "背心；马甲",
+      "note": "法语 veste＝夹克/外套；英语 vest＝背心/马甲。",
+      "example_fr": "Il met une veste avant de sortir.",
+      "example_zh": "他出门前穿上夹克。"
+    },
+    {
+      "id": "faux:timbre",
+      "level": 8,
+      "fr": "timbre",
+      "fr_meaning": "邮票；音色",
+      "en": "timber",
+      "en_meaning": "木材；木料",
+      "note": "法语 timbre＝邮票/音色；英语 timber＝木材。",
+      "example_fr": "J'ai besoin d'un timbre pour cette lettre.",
+      "example_zh": "这封信需要一张邮票。"
+    },
+    {
+      "id": "faux:sortie",
+      "level": 8,
+      "fr": "sortie",
+      "fr_meaning": "出口；外出；输出",
+      "en": "sortie",
+      "en_meaning": "（军事）出击；突围",
+      "note": "法语 sortie＝出口/外出；英语 sortie＝军事出击。",
+      "example_fr": "La sortie du bâtiment est à droite.",
+      "example_zh": "大楼出口在右边。"
+    },
+    {
+      "id": "faux:carte",
+      "level": 8,
+      "fr": "carte",
+      "fr_meaning": "地图；卡片；菜单",
+      "en": "cart",
+      "en_meaning": "手推车；购物车",
+      "note": "法语 carte＝地图/卡片/菜单；英语 cart＝手推车。",
+      "example_fr": "Je regarde la carte pour trouver le musée.",
+      "example_zh": "我看地图找博物馆。"
+    },
+    {
+      "id": "faux:caution",
+      "level": 8,
+      "fr": "caution",
+      "fr_meaning": "押金；保证金；谨慎",
+      "en": "caution",
+      "en_meaning": "谨慎；警告",
+      "note": "法语 caution＝押金/保证金；英语 caution＝谨慎/警告。",
+      "example_fr": "Il faut verser une caution de deux cents euros.",
+      "example_zh": "需要交两百欧元押金。"
+    },
+    {
+      "id": "faux:courrier",
+      "level": 8,
+      "fr": "courrier",
+      "fr_meaning": "邮件；信件",
+      "en": "courier",
+      "en_meaning": "快递员；信使",
+      "note": "法语 courrier＝邮件/信件；英语 courier＝快递员。",
+      "example_fr": "Je reçois beaucoup de courrier chaque semaine.",
+      "example_zh": "我每周收到很多信件。"
+    },
+    {
+      "id": "faux:défaut",
+      "level": 8,
+      "fr": "défaut",
+      "fr_meaning": "缺点；缺陷；缺少",
+      "en": "default",
+      "en_meaning": "默认；违约；拖欠",
+      "note": "法语 défaut＝缺点/缺陷；英语 default＝默认/违约。",
+      "example_fr": "Ce téléphone a un petit défaut.",
+      "example_zh": "这部手机有个小毛病。"
+    },
+    {
+      "id": "faux:devise",
+      "level": 8,
+      "fr": "devise",
+      "fr_meaning": "货币；格言",
+      "en": "devise",
+      "en_meaning": "设计；发明（动词）",
+      "note": "法语 devise＝货币/格言；英语 devise＝设计/发明（动词）。",
+      "example_fr": "L'euro est la devise de plusieurs pays.",
+      "example_zh": "欧元是多个国家的货币。"
+    },
+    {
+      "id": "faux:essence",
+      "level": 8,
+      "fr": "essence",
+      "fr_meaning": "汽油；精华；本质",
+      "en": "essence",
+      "en_meaning": "本质；精华；香精",
+      "note": "法语 essence＝汽油（也有本质/精华义）；英语 essence＝本质/精华。",
+      "example_fr": "Nous devons prendre de l'essence avant de partir.",
+      "example_zh": "出发前我们得加油。"
+    },
+    {
+      "id": "faux:lentille",
+      "level": 8,
+      "fr": "lentille",
+      "fr_meaning": "镜片（隐形眼镜）；扁豆",
+      "en": "lentil",
+      "en_meaning": "扁豆",
+      "note": "法语 lentille＝镜片/扁豆；英语 lentil 只指扁豆。",
+      "example_fr": "Je porte des lentilles de contact.",
+      "example_zh": "我戴隐形眼镜。"
+    },
+    {
+      "id": "faux:poste",
+      "level": 8,
+      "fr": "poste",
+      "fr_meaning": "职位；邮局；收音机",
+      "en": "post",
+      "en_meaning": "邮件；职位；柱子",
+      "note": "法语 poste＝职位/邮局/收音机（阴性 la poste＝邮局）；英语 post＝邮件/职位/柱子。",
+      "example_fr": "Il a obtenu un poste important.",
+      "example_zh": "他得到了一个重要的职位。"
+    }
+  ],
+  "modern": [
+    {
+      "id": "modern:email",
+      "key": "email",
+      "en": "email",
+      "frOfficial": "courriel / mél",
+      "frCommon": "email",
+      "cn": "电子邮件",
+      "note": "法语正式语境常用 courriel；民间与职场仍常说 email。mail 源自法语 male（袋），但 email 是英语构成。",
+      "category": "loanword",
+      "pron": "英 [ˈiːmeɪl] / 法 [i.mɛl]",
+      "level": 1
+    },
+    {
+      "id": "modern:sms",
+      "key": "sms",
+      "en": "le SMS",
+      "frOfficial": "texto",
+      "frCommon": "le SMS、texto",
+      "cn": "短信",
+      "note": "SMS 在法语中为阳性名词；日常也说 texto。",
+      "category": "loanword",
+      "level": 1
+    },
+    {
+      "id": "modern:le-blog",
+      "key": "le blog",
+      "en": "le blog",
+      "frOfficial": "blogue(魁)",
+      "frCommon": "le blog",
+      "cn": "博客",
+      "note": "魁北克用 blogue；法国用 blog。",
+      "category": "loanword",
+      "pronFr": "[blɔɡ]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-web",
+      "key": "le web",
+      "en": "le web",
+      "frOfficial": "la toile",
+      "frCommon": "le web",
+      "cn": "网络",
+      "note": "常用；官方推荐 la toile（较少用）。",
+      "category": "loanword",
+      "pronFr": "[wɛb]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-hashtag",
+      "key": "le hashtag",
+      "en": "le hashtag",
+      "frOfficial": "mot-dièse",
+      "frCommon": "le hashtag",
+      "cn": "话题标签",
+      "note": "法国官方推荐 mot-dièse（2013）；魁北克用 mot-clic。",
+      "category": "loanword",
+      "pronFr": "[aʃtaɡ]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-selfie",
+      "key": "le selfie",
+      "en": "le selfie",
+      "frOfficial": "égoportrait(魁)",
+      "frCommon": "le selfie",
+      "cn": "自拍",
+      "note": "魁北克 OQLF 推荐 égoportrait / autophoto；法兰西学士院也建议 égoportrait。",
+      "category": "loanword",
+      "pronFr": "[sɛlfi]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-cloud",
+      "key": "le cloud",
+      "en": "le cloud",
+      "frOfficial": "informatique en nuage",
+      "frCommon": "le cloud",
+      "cn": "云计算",
+      "note": "FranceTerme 推荐 informatique en nuage；魁北克用 infonuagique。",
+      "category": "loanword",
+      "pronFr": "[klud]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-streaming",
+      "key": "le streaming",
+      "en": "le streaming",
+      "frOfficial": "lecture en continu",
+      "frCommon": "le streaming",
+      "cn": "流媒体播放",
+      "note": "官方推荐 lecture en continu；民间常用 streaming。",
+      "category": "loanword",
+      "pronFr": "[stʁimiŋ]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-podcast",
+      "key": "le podcast",
+      "en": "le podcast",
+      "frOfficial": "balado(魁) / audio à la demande",
+      "frCommon": "le podcast",
+      "cn": "播客",
+      "note": "法国常用 podcast；魁北克用 balado。",
+      "category": "loanword",
+      "pronFr": "[pɔdkast]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-live",
+      "key": "le live",
+      "en": "le live",
+      "frOfficial": "en direct",
+      "frCommon": "le live",
+      "cn": "直播",
+      "note": "常用；正式说法 en direct；法语读 [lajv]。",
+      "category": "loanword",
+      "pron": "英 [laɪv] / 法 [lajv]",
+      "level": 1
+    },
+    {
+      "id": "modern:le-gaming",
+      "key": "le gaming",
+      "en": "le gaming",
+      "frOfficial": "jeu vidéo",
+      "frCommon": "le gaming",
+      "cn": "电子游戏",
+      "note": "常用；正式说法 jeu vidéo。",
+      "category": "loanword",
+      "level": 2
+    },
+    {
+      "id": "modern:le-like",
+      "key": "le like",
+      "en": "le like",
+      "frOfficial": "j'aime",
+      "frCommon": "le like",
+      "cn": "点赞",
+      "note": "借自社交媒体的 like；法语也说 j'aime。",
+      "category": "loanword",
+      "pronFr": "[lajk]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-post",
+      "key": "le post",
+      "en": "le post",
+      "frOfficial": "publication",
+      "frCommon": "le post",
+      "cn": "（社交媒体的）帖子",
+      "note": "正式说法 publication；口语 le post。",
+      "category": "loanword",
+      "pronFr": "[pɔst]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-follower",
+      "key": "le follower",
+      "en": "le follower",
+      "frOfficial": "abonné(e)",
+      "frCommon": "le follower",
+      "cn": "粉丝；关注者",
+      "note": "标准法语 abonné；社交平台上常说 follower。",
+      "category": "loanword",
+      "level": 2
+    },
+    {
+      "id": "modern:le-chat",
+      "key": "le chat",
+      "en": "le chat",
+      "frOfficial": "clavardage (魁) / messagerie instantanée",
+      "frCommon": "le chat",
+      "cn": "网络聊天",
+      "note": "魁北克推荐 clavardage；法国常说 messagerie instantanée，口语 le chat。",
+      "category": "loanword",
+      "pronFr": "[tʃat]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-spoiler",
+      "key": "le spoiler",
+      "en": "le spoiler",
+      "frOfficial": "divulgâchis / divulgâcheur",
+      "frCommon": "le spoiler",
+      "cn": "剧透",
+      "note": "FranceTerme 2020 推荐 divulgâcher（动词）、divulgâchis（剧透内容）；民间说 spoiler。",
+      "category": "loanword",
+      "pronFr": "[spɔjlœʁ]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-fake-news",
+      "key": "le fake news",
+      "en": "la fake news",
+      "frOfficial": "infox",
+      "frCommon": "la fake news / les fake news",
+      "cn": "假新闻",
+      "note": "法语阴性，常用复数 les fake news；官方推荐 infox（2018，阴性）。",
+      "category": "loanword",
+      "pronFr": "[fɛk njuz]（约）",
+      "level": 2
+    },
+    {
+      "id": "modern:le-spam",
+      "key": "le spam",
+      "en": "le spam",
+      "frOfficial": "courrier indésirable",
+      "frCommon": "le spam",
+      "cn": "垃圾邮件",
+      "note": "法国用 courrier indésirable；魁北克用 pourriel。",
+      "category": "loanword",
+      "pronFr": "[spam]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-crash",
+      "key": "le crash",
+      "en": "le crash",
+      "frOfficial": "plantage（计算机）/ accident",
+      "frCommon": "le crash",
+      "cn": "崩溃、撞车",
+      "note": "借自英语；计算机“崩溃”常用 plantage。",
+      "category": "loanword",
+      "pronFr": "[kʁaʃ]",
+      "level": 2
+    },
+    {
+      "id": "modern:le-deepfake",
+      "key": "le deepfake",
+      "en": "le deepfake",
+      "frOfficial": "infox vidéo / vidéotox",
+      "frCommon": "le deepfake",
+      "cn": "深度伪造（视频）",
+      "note": "FranceTerme 2020 推荐 infox vidéo / vidéotox；魁北克 OQLF 推荐 hypertrucage。",
+      "category": "loanword",
+      "pronFr": "[dipfɛk]",
+      "level": 2
+    },
+    {
+      "id": "modern:computer",
+      "key": "computer",
+      "en": "computer",
+      "frOfficial": "ordinateur",
+      "frCommon": "ordinateur",
+      "cn": "计算机",
+      "note": "官方造词成功例：1955 年 ordinateur（雅克·佩雷 / IBM 法国），全法通用。",
+      "category": "official_coinage",
+      "level": 3
+    },
+    {
+      "id": "modern:software",
+      "key": "software",
+      "en": "software",
+      "frOfficial": "logiciel",
+      "frCommon": "logiciel",
+      "cn": "软件",
+      "note": "官方造词成功例：logiciel 全法通用。",
+      "category": "official_coinage",
+      "level": 3
+    },
+    {
+      "id": "modern:download",
+      "key": "download",
+      "en": "download",
+      "frOfficial": "télécharger",
+      "frCommon": "télécharger",
+      "cn": "下载",
+      "note": "成功例：télécharger 全法通用。",
+      "category": "official_coinage",
+      "level": 3
+    },
+    {
+      "id": "modern:le-smartphone",
+      "key": "le smartphone",
+      "en": "le smartphone",
+      "frOfficial": "mobile multifonction (mobile)",
+      "frCommon": "le smartphone",
+      "cn": "智能手机",
+      "note": "FranceTerme 2018 年推荐 mobile multifonction（缩写 mobile）；此前曾推荐 ordiphone；民间仍说 smartphone。",
+      "category": "loanword",
+      "pronFr": "[smaʁtfɔn]",
+      "level": 3
+    },
+    {
+      "id": "modern:le-firewall",
+      "key": "le firewall",
+      "en": "le firewall",
+      "frOfficial": "pare-feu",
+      "frCommon": "le firewall",
+      "cn": "防火墙",
+      "note": "pare-feu 是通用法语说法；技术语境也见 firewall。",
+      "category": "loanword",
+      "level": 3
+    },
+    {
+      "id": "modern:le-hacker",
+      "key": "le hacker",
+      "en": "le hacker",
+      "frOfficial": "fouineur",
+      "frCommon": "le hacker",
+      "cn": "黑客",
+      "note": "FranceTerme 1999 年推荐 fouineur（对应 hacker）；pirate 对应 cracker。日常也说 hacker。",
+      "category": "loanword",
+      "pronFr": "[akœʁ]",
+      "level": 3
+    },
+    {
+      "id": "modern:le-cookie",
+      "key": "le cookie",
+      "en": "le cookie",
+      "frOfficial": "témoin de connexion (témoin)",
+      "frCommon": "le cookie",
+      "cn": "网站缓存标识 / Cookie",
+      "note": "FranceTerme 1999 年推荐 témoin de connexion（缩写 témoin）；CNIL 也用 témoin。",
+      "category": "loanword",
+      "pronFr": "[kuki]",
+      "level": 3
+    },
+    {
+      "id": "modern:le-phishing",
+      "key": "le phishing",
+      "en": "le phishing",
+      "frOfficial": "hameçonnage",
+      "frCommon": "le phishing",
+      "cn": "网络钓鱼",
+      "note": "FranceTerme / OQLF 推荐 hameçonnage，媒体多用。",
+      "category": "loanword",
+      "pronFr": "[fiʃiŋ]",
+      "level": 3
+    },
+    {
+      "id": "modern:le-ransomware",
+      "key": "le ransomware",
+      "en": "le ransomware",
+      "frOfficial": "logiciel rançonneur (rançonneur)",
+      "frCommon": "le ransomware",
+      "cn": "勒索软件",
+      "note": "FranceTerme 2018 推荐 logiciel rançonneur；rançongiciel 很常用，但被官方列为“不推荐”。",
+      "category": "loanword",
+      "level": 3
+    },
+    {
+      "id": "modern:le-malware",
+      "key": "le malware",
+      "en": "le malware",
+      "frOfficial": "logiciel malveillant",
+      "frCommon": "le malware",
+      "cn": "恶意软件",
+      "note": "法语常用 logiciel malveillant；魁北克也说 maliciel。",
+      "category": "loanword",
+      "level": 3
+    },
+    {
+      "id": "modern:le-job",
+      "key": "le job",
+      "en": "le job",
+      "frOfficial": "emploi / travail",
+      "frCommon": "le job",
+      "cn": "工作",
+      "note": "口语常用；正式场合用 emploi / travail。",
+      "category": "loanword",
+      "pronFr": "[dʒɔb]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-manager",
+      "key": "le manager",
+      "en": "le manager",
+      "frOfficial": "gestionnaire / directeur",
+      "frCommon": "le manager",
+      "cn": "经理",
+      "note": "职场常用；正式说法 gestionnaire / directeur。",
+      "category": "loanword",
+      "pronFr": "[manaʒɛʁ]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-business",
+      "key": "le business",
+      "en": "le business",
+      "frOfficial": "affaires",
+      "frCommon": "le business",
+      "cn": "生意",
+      "note": "商界常用；正式说法 les affaires。",
+      "category": "loanword",
+      "pronFr": "[biznɛs]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-meeting",
+      "key": "le meeting",
+      "en": "le meeting",
+      "frOfficial": "réunion",
+      "frCommon": "le meeting",
+      "cn": "会议",
+      "note": "职场常用；正式语境用 réunion。",
+      "category": "loanword",
+      "pronFr": "[mitiŋ]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-brainstorming",
+      "key": "le brainstorming",
+      "en": "le brainstorming",
+      "frOfficial": "remue-méninges",
+      "frCommon": "le brainstorming",
+      "cn": "头脑风暴",
+      "note": "官方推荐 remue-méninges（形象但少用）。",
+      "category": "loanword",
+      "level": 4
+    },
+    {
+      "id": "modern:le-planning",
+      "key": "le planning",
+      "en": "le planning",
+      "frOfficial": "planification / emploi du temps",
+      "frCommon": "le planning",
+      "cn": "计划表",
+      "note": "常用；也可说 planification / emploi du temps。",
+      "category": "loanword",
+      "level": 4
+    },
+    {
+      "id": "modern:le-deadline",
+      "key": "le deadline",
+      "en": "la deadline",
+      "frOfficial": "échéance / date limite",
+      "frCommon": "la deadline（法国）/ le deadline（魁北克）",
+      "cn": "截止日期",
+      "note": "法国常用阴性 la deadline；魁北克常用阳性 le deadline；推荐 échéance / date limite。",
+      "category": "loanword",
+      "pronFr": "[dɛdlajn]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-sponsor",
+      "key": "le sponsor",
+      "en": "le sponsor",
+      "frOfficial": "commanditaire / parrain",
+      "frCommon": "le sponsor",
+      "cn": "赞助商",
+      "note": "常用；正式说法 commanditaire / parrain。",
+      "category": "loanword",
+      "level": 4
+    },
+    {
+      "id": "modern:le-coworking",
+      "key": "le coworking",
+      "en": "le coworking",
+      "frOfficial": "cotravail",
+      "frCommon": "le coworking",
+      "cn": "共享办公",
+      "note": "常用；官方推荐 cotravail（少用）。",
+      "category": "loanword",
+      "pronFr": "[kowɔʁkiŋ]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-startup",
+      "key": "le startup",
+      "en": "la start-up",
+      "frOfficial": "jeune pousse",
+      "frCommon": "la start-up / startup",
+      "cn": "初创企业",
+      "note": "法语阴性名词：une start-up；官方推荐 jeune pousse。",
+      "category": "loanword",
+      "pronFr": "[staʁtœp]",
+      "level": 4
+    },
+    {
+      "id": "modern:le-freelance",
+      "key": "le freelance",
+      "en": "le freelance",
+      "frOfficial": "travailleur indépendant / pigiste",
+      "frCommon": "le freelance",
+      "cn": "自由职业者",
+      "note": "正式说法 travailleur indépendant；freelance 常用。",
+      "category": "loanword",
+      "pronFr": "[fʁilɑ̃s]",
+      "level": 5
+    },
+    {
+      "id": "modern:l-open-space",
+      "key": "l'open space",
+      "en": "l'open space",
+      "frOfficial": "espace ouvert / bureau paysager (魁)",
+      "frCommon": "l'open space",
+      "cn": "开放式办公室",
+      "note": "正式说法 espace ouvert；魁北克也说 bureau paysager；日常说 open space。",
+      "category": "loanword",
+      "pronFr": "[ɔpɛnspɛs]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-burn-out",
+      "key": "le burn-out",
+      "en": "le burn-out",
+      "frOfficial": "syndrome d'épuisement professionnel",
+      "frCommon": "le burn-out",
+      "cn": "职业倦怠",
+      "note": "FranceTerme 推荐 syndrome d'épuisement professionnel；媒体与日常仍常用 burn-out。",
+      "category": "loanword",
+      "pronFr": "[bœʁnaut]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-challenge",
+      "key": "le challenge",
+      "en": "le challenge",
+      "frOfficial": "défi",
+      "frCommon": "le challenge",
+      "cn": "挑战",
+      "note": "标准法语 défi；challenge 在体育/口语中常见。",
+      "category": "loanword",
+      "pronFr": "[ʃalɑ̃ʒ]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-timing",
+      "key": "le timing",
+      "en": "le timing",
+      "frOfficial": "calendrier / minutage",
+      "frCommon": "le timing",
+      "cn": "时间安排；时机",
+      "note": "正式语境可用 calendrier / minutage；timing 常指“节奏、时机”。",
+      "category": "loanword",
+      "pronFr": "[timiŋ]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-deal",
+      "key": "le deal",
+      "en": "le deal",
+      "frOfficial": "accord / marché",
+      "frCommon": "le deal",
+      "cn": "交易；协议",
+      "note": "标准法语 accord / marché；口语 le deal。",
+      "category": "loanword",
+      "pronFr": "[dil]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-kpi",
+      "key": "le KPI",
+      "en": "le KPI",
+      "frOfficial": "indicateur clé de performance",
+      "frCommon": "le KPI",
+      "cn": "关键绩效指标",
+      "note": "法语全称 indicateur clé de performance；职场常用 KPI。",
+      "category": "loanword",
+      "level": 5
+    },
+    {
+      "id": "modern:le-community-manager",
+      "key": "le community manager",
+      "en": "le community manager",
+      "frOfficial": "animateur, animatrice de communauté",
+      "frCommon": "le community manager",
+      "cn": "社群运营；社区经理",
+      "note": "FranceTerme 2013 推荐 animateur / gestionnaire de communauté。",
+      "category": "loanword",
+      "level": 5
+    },
+    {
+      "id": "modern:le-casting",
+      "key": "le casting",
+      "en": "le casting",
+      "frOfficial": "distribution",
+      "frCommon": "le casting",
+      "cn": "选角",
+      "note": "常用；正式说法 distribution。",
+      "category": "loanword",
+      "level": 5
+    },
+    {
+      "id": "modern:le-best-seller",
+      "key": "le best-seller",
+      "en": "le best-seller",
+      "frOfficial": "succès de librairie",
+      "frCommon": "le best-seller",
+      "cn": "畅销书",
+      "note": "常用；也可说 succès de librairie。",
+      "category": "loanword",
+      "pronFr": "[bɛstsɛlœʁ]",
+      "level": 5
+    },
+    {
+      "id": "modern:le-show",
+      "key": "le show",
+      "en": "le show",
+      "frOfficial": "spectacle",
+      "frCommon": "le show",
+      "cn": "演出、综艺节目",
+      "note": "民间常用；正式说法 spectacle。",
+      "category": "loanword",
+      "pronFr": "[ʃo]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-look",
+      "key": "le look",
+      "en": "le look",
+      "frOfficial": "apparence / style",
+      "frCommon": "le look",
+      "cn": "外形、造型",
+      "note": "常用；官方多建议 apparence / style。",
+      "category": "loanword",
+      "pronFr": "[luk]",
+      "level": 6
+    },
+    {
+      "id": "modern:ok",
+      "key": "OK",
+      "en": "OK",
+      "frOfficial": "d'accord",
+      "frCommon": "OK",
+      "cn": "好的、行",
+      "note": "口语常用；正式说法 d'accord。",
+      "category": "loanword",
+      "pron": "英 [ˌəʊˈkeɪ] / 法 [ɔ.kɛ]",
+      "level": 6
+    },
+    {
+      "id": "modern:cool",
+      "key": "cool",
+      "en": "cool",
+      "frOfficial": "super / génial",
+      "frCommon": "cool",
+      "cn": "酷的",
+      "note": "口语常用；也可说 super / génial。",
+      "category": "loanword",
+      "pron": "英 [kuːl] / 法 [kul]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-trailer",
+      "key": "le trailer",
+      "en": "le trailer",
+      "frOfficial": "bande-annonce",
+      "frCommon": "le trailer",
+      "cn": "预告片",
+      "note": "标准法语 bande-annonce；trailer 常见于口语/网络。",
+      "category": "loanword",
+      "pronFr": "[tʁɛlœʁ]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-flyer",
+      "key": "le flyer",
+      "en": "le flyer",
+      "frOfficial": "tract / prospectus",
+      "frCommon": "le flyer",
+      "cn": "传单",
+      "note": "标准法语 tract / prospectus；flyer 常用于活动宣传。",
+      "category": "loanword",
+      "pronFr": "[flajœʁ]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-poster",
+      "key": "le poster",
+      "en": "le poster",
+      "frOfficial": "affiche",
+      "frCommon": "le poster",
+      "cn": "海报",
+      "note": "标准法语 affiche；poster 多指装饰性海报。",
+      "category": "loanword",
+      "pronFr": "[pɔstɛʁ]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-comeback",
+      "key": "le comeback",
+      "en": "le comeback",
+      "frOfficial": "retour",
+      "frCommon": "le comeback",
+      "cn": "复出；回归",
+      "note": "标准法语 retour；comeback 多用于演艺/体育。",
+      "category": "loanword",
+      "pronFr": "[kɔmbak]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-remake",
+      "key": "le remake",
+      "en": "le remake",
+      "frOfficial": "nouvelle version",
+      "frCommon": "le remake",
+      "cn": "翻拍版；重制版",
+      "note": "法语也可说 nouvelle version；remake 常见。",
+      "category": "loanword",
+      "pronFr": "[ʁimɛk]",
+      "level": 6
+    },
+    {
+      "id": "modern:le-buzz",
+      "key": "le buzz",
+      "en": "le buzz",
+      "frOfficial": "battage médiatique",
+      "frCommon": "le buzz",
+      "cn": "网络热议；炒作",
+      "note": "法语可说 battage médiatique / ramdam；buzz 常指网络热度。",
+      "category": "loanword",
+      "pronFr": "[bœz]",
+      "level": 6
+    },
+    {
+      "id": "modern:iphone",
+      "key": "iphone",
+      "en": "l'iPhone / un iPhone",
+      "frOfficial": "（无，属品牌名）",
+      "frCommon": "un iPhone",
+      "cn": "iPhone（品牌）",
+      "note": "品牌名，不译；一般说 un iPhone。",
+      "category": "brand",
+      "pronFr": "[ajfɔn]",
+      "level": 7
+    },
+    {
+      "id": "modern:week-end",
+      "key": "week-end",
+      "en": "week-end",
+      "frOfficial": "fin de semaine",
+      "frCommon": "week-end",
+      "cn": "周末",
+      "note": "week-end 已被法兰西学士院词典收录；魁北克标准说法是 fin de semaine，法国较少用。",
+      "category": "loanword",
+      "pron": "英 [ˌwiːkˈend] / 法 [wi.kɛnd]",
+      "level": 7
+    },
+    {
+      "id": "modern:le-foot",
+      "key": "le foot",
+      "en": "le foot",
+      "frOfficial": "football",
+      "frCommon": "le foot",
+      "cn": "足球",
+      "note": "football 的日常缩略；已完全融入法语。",
+      "category": "loanword",
+      "pronFr": "[fut]",
+      "level": 7
+    },
+    {
+      "id": "modern:le-shopping",
+      "key": "le shopping",
+      "en": "le shopping",
+      "frOfficial": "magasinage(魁)/lèche-vitrine",
+      "frCommon": "le shopping",
+      "cn": "购物",
+      "note": "民间常说 shopping；魁北克用 magasinage，lèche-vitrine 指“橱窗购物”。",
+      "category": "loanword",
+      "pronFr": "[ʃɔpiŋ]",
+      "level": 7
+    },
+    {
+      "id": "modern:le-fast-food",
+      "key": "le fast-food",
+      "en": "le fast-food",
+      "frOfficial": "restauration rapide",
+      "frCommon": "le fast-food",
+      "cn": "快餐",
+      "note": "常用；官方推荐 restauration rapide。",
+      "category": "loanword",
+      "pronFr": "[fastfud]",
+      "level": 7
+    },
+    {
+      "id": "modern:le-fitness",
+      "key": "le fitness",
+      "en": "le fitness",
+      "frOfficial": "gymnastique",
+      "frCommon": "le fitness",
+      "cn": "健身",
+      "note": "常用；也可说 remise en forme / gymnastique。",
+      "category": "loanword",
+      "pronFr": "[fitnɛs]",
+      "level": 7
+    },
+    {
+      "id": "modern:le-low-cost",
+      "key": "le low-cost",
+      "en": "le low-cost",
+      "frOfficial": "à bas coût / à bas prix",
+      "frCommon": "le low-cost",
+      "cn": "低成本的；廉价的",
+      "note": "法语可说 à bas coût；low-cost 常用于航空/旅宿。",
+      "category": "loanword",
+      "level": 7
+    },
+    {
+      "id": "modern:le-check-in",
+      "key": "le check-in",
+      "en": "le check-in",
+      "frOfficial": "enregistrement",
+      "frCommon": "le check-in",
+      "cn": "值机；入住登记",
+      "note": "标准法语 enregistrement；酒店/航空口语用 check-in。",
+      "category": "loanword",
+      "level": 7
+    },
+    {
+      "id": "modern:le-duty-free",
+      "key": "le duty-free",
+      "en": "le duty-free",
+      "frOfficial": "détaxe / boutique hors taxes",
+      "frCommon": "le duty-free",
+      "cn": "免税店；免税",
+      "note": "法语说 boutique hors taxes / détaxe；duty-free 常见于机场。",
+      "category": "loanword",
+      "level": 7
+    },
+    {
+      "id": "modern:le-food-truck",
+      "key": "le food-truck",
+      "en": "le food-truck",
+      "frOfficial": "camion-restaurant",
+      "frCommon": "le food-truck",
+      "cn": "餐车",
+      "note": "OQLF 推荐 camion-restaurant；法国常用 food-truck。",
+      "category": "loanword",
+      "level": 7
+    },
+    {
+      "id": "modern:le-street-art",
+      "key": "le street art",
+      "en": "le street art",
+      "frOfficial": "art urbain",
+      "frCommon": "le street art",
+      "cn": "街头艺术",
+      "note": "FranceTerme / OQLF 推荐 art urbain；street art 也很常见。",
+      "category": "loanword",
+      "level": 8
+    },
+    {
+      "id": "modern:le-skate",
+      "key": "le skate",
+      "en": "le skate",
+      "frOfficial": "planche à roulettes",
+      "frCommon": "le skate",
+      "cn": "滑板",
+      "note": "标准法语 planche à roulettes；日常 le skate。",
+      "category": "loanword",
+      "pronFr": "[skɛt]",
+      "level": 8
+    },
+    {
+      "id": "modern:le-rooftop",
+      "key": "le rooftop",
+      "en": "le rooftop",
+      "frOfficial": "toit-terrasse",
+      "frCommon": "le rooftop",
+      "cn": "屋顶露台",
+      "note": "OQLF 推荐 toit-terrasse；法国城市口语常用 rooftop。",
+      "category": "loanword",
+      "pronFr": "[ʁuftɔp]",
+      "level": 8
+    },
+    {
+      "id": "modern:les-people",
+      "key": "les people",
+      "en": "les people",
+      "frOfficial": "personnalités / célébrités",
+      "frCommon": "les people",
+      "cn": "名人（娱乐圈）",
+      "note": "法语 people 专指娱乐圈名人，通常用复数。",
+      "category": "loanword",
+      "pronFr": "[pipl]",
+      "level": 8
+    },
+    {
+      "id": "modern:la-star",
+      "key": "la star",
+      "en": "la star",
+      "frOfficial": "vedette",
+      "frCommon": "la star",
+      "cn": "明星",
+      "note": "标准法语 vedette；star 很常用。",
+      "category": "loanword",
+      "pronFr": "[staʁ]",
+      "level": 8
+    },
+    {
+      "id": "modern:le-fan",
+      "key": "le fan",
+      "en": "le fan",
+      "frOfficial": "admirateur / passionné",
+      "frCommon": "le fan",
+      "cn": "粉丝；爱好者",
+      "note": "标准法语 admirateur / passionné；fan 日常常用。",
+      "category": "loanword",
+      "pronFr": "[fan]",
+      "level": 8
+    },
+    {
+      "id": "modern:le-show-biz",
+      "key": "le show-biz",
+      "en": "le show-biz",
+      "frOfficial": "monde du spectacle",
+      "frCommon": "le show-biz",
+      "cn": "演艺圈",
+      "note": "标准法语 monde du spectacle；show-biz 常见于媒体。",
+      "category": "loanword",
+      "pronFr": "[ʃobiz]",
+      "level": 8
+    },
+    {
+      "id": "modern:le-greenwashing",
+      "key": "le greenwashing",
+      "en": "le greenwashing",
+      "frOfficial": "verdissement d'image",
+      "frCommon": "le greenwashing",
+      "cn": "漂绿；虚假环保宣传",
+      "note": "FranceTerme 2013 推荐 verdissement d'image；écoblanchiment 在魁北克常用；媒体仍多用 greenwashing。",
+      "category": "loanword",
+      "level": 8
+    },
+    {
+      "id": "modern:le-soft-power",
+      "key": "le soft power",
+      "en": "le soft power",
+      "frOfficial": "puissance d'influence",
+      "frCommon": "le soft power",
+      "cn": "软实力",
+      "note": "FranceTerme 推荐 puissance d'influence；日常与媒体也常说 soft power。",
+      "category": "loanword",
+      "level": 8
+    },
+    {
+      "id": "modern:le-wellness",
+      "key": "le wellness",
+      "en": "le wellness",
+      "frOfficial": "bien-être",
+      "frCommon": "le wellness",
+      "cn": "健康养生；康养",
+      "note": "标准法语 bien-être；wellness 常见于商业/康养语境。",
+      "category": "loanword",
+      "level": 8
+    }
+  ],
+  "fauxAnglicismes": [
+    {
+      "fr": "le footing",
+      "fr_meaning": "慢跑",
+      "en": "jogging",
+      "en_meaning": "慢跑（英语不说 footing）",
+      "note": "英语 footing＝基础、立足点；法语 footing 是“慢跑”"
+    },
+    {
+      "fr": "le smoking",
+      "fr_meaning": "男士晚礼服、燕尾服",
+      "en": "tuxedo",
+      "en_meaning": "晚礼服",
+      "note": "英语 smoking＝吸烟；法语 smoking 来自 smoking jacket"
+    },
+    {
+      "fr": "le parking",
+      "fr_meaning": "停车场",
+      "en": "car park / parking lot",
+      "en_meaning": "停车场",
+      "note": "英语 parking 一般作动名词/定语，不单独作名词“停车场”"
+    },
+    {
+      "fr": "le pressing",
+      "fr_meaning": "干洗店",
+      "en": "dry cleaner's",
+      "en_meaning": "干洗店",
+      "note": "英语 pressing＝紧迫的/熨烫"
+    },
+    {
+      "fr": "le brushing",
+      "fr_meaning": "吹风造型",
+      "en": "blow-dry",
+      "en_meaning": "吹风造型",
+      "note": "英语 brushing＝刷（动名词）"
+    },
+    {
+      "fr": "le relooking",
+      "fr_meaning": "形象改造",
+      "en": "makeover",
+      "en_meaning": "改头换面",
+      "note": "英语 relooking 不作为“形象改造”的常用名词"
+    },
+    {
+      "fr": "le zapping",
+      "fr_meaning": "频繁换台",
+      "en": "channel surfing",
+      "en_meaning": "换台",
+      "note": "英语 zap＝快速击打/切换，但名词用法不同"
+    },
+    {
+      "fr": "le baby-foot",
+      "fr_meaning": "桌式足球",
+      "en": "table football / foosball",
+      "en_meaning": "桌式足球",
+      "note": "英语不说 baby-foot"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "911",
+      "event": "《圣克莱尔-埃普特和约》：西法兰克国王查理三世封维京首领罗洛于鲁昂一带，诺曼底公国由此起步。"
+    },
+    {
+      "year": "1042–1066",
+      "event": "忏悔者爱德华在位；诺曼底影响进入英格兰宫廷，已有少量法语词进入英语。"
+    },
+    {
+      "year": "1066",
+      "event": "黑斯廷斯战役（10 月 14 日）；威廉加冕为英格兰国王（12 月 25 日）。"
+    },
+    {
+      "year": "1086",
+      "event": "《末日审判书》完成，以拉丁语书写。"
+    },
+    {
+      "year": "1152",
+      "event": "埃莉诺婚嫁亨利二世，阿基坦归入金雀花王朝；1154 年亨利二世即位。"
+    },
+    {
+      "year": "1204",
+      "event": "法王腓力二世夺取诺曼底，约翰王失去诺曼底。"
+    },
+    {
+      "year": "1259",
+      "event": "《巴黎条约》：英王放弃诺曼底、安茹等地，保留阿基坦（加斯科涅）。"
+    },
+    {
+      "year": "1337",
+      "event": "爱德华三世索要法国王位，百年战争爆发。"
+    },
+    {
+      "year": "1347",
+      "event": "英军攻占加莱；加莱成为英国在欧陆的据点直至 1558 年。"
+    },
+    {
+      "year": "1362",
+      "event": "英国《法庭辩护法令》（36 Edw. III c. 15）：法庭口头辩护改用英语，诉讼记录仍用拉丁语。"
+    },
+    {
+      "year": "1399",
+      "event": "亨利四世即位，诺曼征服后首位以英语为母语的英格兰国王。"
+    },
+    {
+      "year": "1415",
+      "event": "阿金库尔战役。"
+    },
+    {
+      "year": "1429",
+      "event": "圣女贞德解奥尔良之围，护送查理七世到兰斯加冕（7 月 17 日）。"
+    },
+    {
+      "year": "1453",
+      "event": "卡斯蒂永战役；百年战争结束，英国仅剩加莱（至 1558 年）。"
+    },
+    {
+      "year": "1539",
+      "event": "《维莱-科特雷法令》：法语取代拉丁语成为法国王室行政文书语言。"
+    },
+    {
+      "year": "1598",
+      "event": "亨利四世颁布《南特敕令》，给予胡格诺派信仰自由。"
+    },
+    {
+      "year": "1635",
+      "event": "黎塞留创立法兰西学士院。"
+    },
+    {
+      "year": "1685",
+      "event": "路易十四废除《南特敕令》，大批胡格诺教徒流亡英国等地。"
+    },
+    {
+      "year": "1731",
+      "event": "英国《法庭程序法》（4 Geo. II c. 26）生效，要求诉讼文书使用英语，法律法语/拉丁语退出法庭。"
+    },
+    {
+      "year": "1919",
+      "event": "《凡尔赛条约》以英法双语作准；英语国际地位上升。"
+    },
+    {
+      "year": "1945",
+      "event": "联合国成立，英法同为官方语言；战后英语逐渐成为国际通用语。"
+    },
+    {
+      "year": "1955",
+      "event": "IBM 法国公司采纳雅克·佩雷提议的 ordinateur（4 月 16 日）。"
+    },
+    {
+      "year": "1962",
+      "event": "菲利普·德雷福斯创制 informatique。"
+    },
+    {
+      "year": "1964",
+      "event": "勒内·埃蒂安布尔《Parlez-vous franglais ?》出版，批评英语对法语的渗透。"
+    },
+    {
+      "year": "1967",
+      "event": "菲利普·勒纳尔等提出 logiciel（一说 1969 年；1972 年法兰西学士院采纳）。"
+    },
+    {
+      "year": "1975",
+      "event": "《巴斯-奥里奥尔法》：公共标识与商业广告须使用法语。"
+    },
+    {
+      "year": "1992",
+      "event": "法国宪法修改，增写“共和国的语言是法语”。"
+    },
+    {
+      "year": "1994",
+      "event": "《图邦法》（loi n° 94-665 du 4 août 1994）：公共标识、广告、商业文书与公共服务使用法语。"
+    },
+    {
+      "year": "1996–2003",
+      "event": "courriel 在魁北克出现并获 OQLF 推荐（1997/1998）；2003 年法国 CELF 推荐。"
+    },
+    {
+      "year": "2018",
+      "event": "CELF 推荐 infox 替代 fake news（《政府公报》2018 年 10 月 4 日）。"
+    }
+  ],
+  "references": {
+    "papers": [
+      {
+        "citation": "侯明华. 中世纪英国民族认同建构中的语言因素研究[D]. 杭州: 浙江大学, 2017.",
+        "reliability": "高（博士论文，215 页）；三语并存、百年战争与民族认同部分可靠。"
+      },
+      {
+        "citation": "贾琼. 从社会历史角度看法语对英语的影响[J]. 经济研究导刊, 2014(34): 297-298.",
+        "reliability": "中；911/1066 叙述可用，但“70% 词汇来源”“拉丁词汇一半以上经法语”等统计口径需另核。"
+      },
+      {
+        "citation": "张治国, 郭勤. 从语言政策视角看英语从“平民语言”发展为“贵族语言”[J]. 语言政策与规划研究, 2019(1): 36-45, 106.",
+        "reliability": "高；语言政策/地位规划框架可靠。"
+      },
+      {
+        "citation": "李玲. 法语对英语词汇的影响[J]. 西部皮革, 2017(6): 174-175.",
+        "reliability": "中；引用 Baugh & Cable 的“约 10,000 词、75% 仍在使用”可用；短文，细节需核。"
+      },
+      {
+        "citation": "王艺睿. 浅析文化碰撞中外来语对英语的影响[J]. 英语广场, 2024(24): 35-38.",
+        "reliability": "中；分期与外来语概述可用；属普及性文章。"
+      },
+      {
+        "citation": "王元. 社会历史视角下法语对英语词汇的影响浅析[J]. 文化创新比较研究, 2020(4): 94-95.",
+        "reliability": "低—中；有“solution 为宗教词”“诺曼底公园”等错误；饮食段把司各特小说当史料，慎用作依据。"
+      },
+      {
+        "citation": "李维屏. 论中世纪英国的共同体思想与文学想象[J]. 外国文学, 2023(3): 3-13.",
+        "reliability": "高；中世纪英国文学与共同体想象，可用于文化叙事背景。"
+      },
+      {
+        "citation": "章妮娜. 诺曼时期法语对英语词汇的影响[J]. 英语广场, 2018(9): 42-43.",
+        "reliability": "低；存在“Sikang cake”“in、-th 拼写”等明显讹误，不建议作为词源依据，可换为 Rothwell 或 Ingham。"
+      },
+      {
+        "citation": "朱静怡, 谭蓉蓉. 近代英法语言文化的交往与融合——以诺曼征服与斯图亚特王朝复辟为案例[J]. 历史教学(下半月刊), 2016(3): 60-64.",
+        "reliability": "较高；诺曼征服、斯图亚特复辟、英语地位变化；注意“世界史研究”是栏目名，不是刊名。"
+      }
+    ],
+    "online": [
+      {
+        "name": "Oxford English Dictionary (OED)",
+        "url": "https://www.oed.com/",
+        "use": "词源与最早书证（需机构订阅）"
+      },
+      {
+        "name": "Etymonline",
+        "url": "https://www.etymonline.com/",
+        "use": "快速核对英语词源"
+      },
+      {
+        "name": "CNRTL / TLFi",
+        "url": "https://www.cnrtl.fr/",
+        "use": "法语词源、释义、历史用法"
+      },
+      {
+        "name": "Anglo-Norman Dictionary (AND)",
+        "url": "https://www.anglo-norman.net/",
+        "use": "盎格鲁-诺曼语词库"
+      },
+      {
+        "name": "Middle English Dictionary (MED)",
+        "url": "https://quod.lib.umich.edu/m/middle-english-dictionary/",
+        "use": "中古英语书证"
+      },
+      {
+        "name": "FranceTerme",
+        "url": "https://www.franceterme.culture.fr/",
+        "use": "法国官方术语数据库（CELF/DGLFLF）"
+      },
+      {
+        "name": "Dictionnaire de l'Académie française",
+        "url": "https://www.dictionnaire-academie.fr/",
+        "use": "法兰西学士院词典（第 9 版）"
+      },
+      {
+        "name": "OQLF Vitrine linguistique",
+        "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/",
+        "use": "魁北克法语术语与推荐词"
+      },
+      {
+        "name": "Légifrance",
+        "url": "https://www.legifrance.gouv.fr/",
+        "use": "《图邦法》等法律原文"
+      }
+    ],
+    "furtherReading": [
+      {
+        "citation": "Baugh, Albert C., and Thomas Cable. A History of the English Language. 6th ed. London: Routledge, 2013."
+      },
+      {
+        "citation": "Crystal, David. The Stories of English. London: Penguin, 2004."
+      },
+      {
+        "citation": "Rothwell, William. “The Role of French in Thirteenth-Century England.” Bulletin of the John Rylands University Library of Manchester 58 (1976): 445–466."
+      },
+      {
+        "citation": "Lusignan, Serge. Parler vulgairement: les intellectuels et la langue française aux XIIIe et XIVe siècles. Paris: Vrin, 1986."
+      },
+      {
+        "citation": "Ingham, Richard, ed. The Anglo-Norman Language and its Contexts. Woodbridge: York Medieval Press, 2010."
+      },
+      {
+        "citation": "Allmand, Christopher. The Hundred Years War: England and France at War, c. 1300–c. 1450. Cambridge: Cambridge University Press, 1988."
+      },
+      {
+        "citation": "Koessler, Maxime, and Jules Derocquigny. Les faux amis, ou, Les trahisons du vocabulaire anglais (conseils aux traducteurs). Paris: Vuibert, 1928."
+      },
+      {
+        "citation": "Tournier, Jean. Les mots anglais du français. Paris: Belin, 1998."
+      },
+      {
+        "citation": "Étiemble, René. Parlez-vous franglais ? Paris: Gallimard, 1964."
+      }
+    ]
+  },
+  "modernLevels": [
+    {
+      "id": "l1",
+      "level": 1,
+      "title": "网络与社交 I",
+      "titleFr": "Réseaux et société I",
+      "titleEn": "Network & social I"
+    },
+    {
+      "id": "l2",
+      "level": 2,
+      "title": "网络与社交 II",
+      "titleFr": "Réseaux et société II",
+      "titleEn": "Network & social II"
+    },
+    {
+      "id": "l3",
+      "level": 3,
+      "title": "科技与安全",
+      "titleFr": "Technologie et sécurité",
+      "titleEn": "Tech & security"
+    },
+    {
+      "id": "l4",
+      "level": 4,
+      "title": "工作与职场",
+      "titleFr": "Travail et bureau",
+      "titleEn": "Work & office"
+    },
+    {
+      "id": "l5",
+      "level": 5,
+      "title": "工作与商业",
+      "titleFr": "Travail et commerce",
+      "titleEn": "Work & business"
+    },
+    {
+      "id": "l6",
+      "level": 6,
+      "title": "媒体与流行",
+      "titleFr": "Médias et tendances",
+      "titleEn": "Media & trends"
+    },
+    {
+      "id": "l7",
+      "level": 7,
+      "title": "生活与消费",
+      "titleFr": "Vie quotidienne et consommation",
+      "titleEn": "Everyday life & consumer"
+    },
+    {
+      "id": "l8",
+      "level": 8,
+      "title": "文化与社会",
+      "titleFr": "Culture et société",
+      "titleEn": "Culture & society"
+    }
+  ]
+}

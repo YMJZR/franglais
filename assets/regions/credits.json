@@ -1,0 +1,132 @@
+[
+  {
+    "id": "auvergne-rhone-alpes",
+    "file": "assets/regions/auvergne-rhone-alpes.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "View of Lyon.JPG",
+    "author": "Otourly? / Wikimedia Commons",
+    "license": "CC BY-SA",
+    "description": "Lyon from Fourvière",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Lyon.JPG"
+  },
+  {
+    "id": "bourgogne-franche-comte",
+    "file": "assets/regions/bourgogne-franche-comte.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Closvougeot.jpg",
+    "author": "Jebulon",
+    "license": "CC BY-SA 3.0",
+    "description": "Clos de Vougeot vineyard",
+    "url": "https://commons.wikimedia.org/wiki/File:Closvougeot.jpg"
+  },
+  {
+    "id": "bretagne",
+    "file": "assets/regions/bretagne.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Alignements de Carnac.JPG",
+    "author": "Wikimedia Commons",
+    "license": "CC BY-SA",
+    "description": "Alignements de Carnac",
+    "url": "https://commons.wikimedia.org/wiki/File:Alignements_de_Carnac.JPG"
+  },
+  {
+    "id": "centre-val-de-loire",
+    "file": "assets/regions/centre-val-de-loire.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Château de Chambord - Loir-Et-Cher.JPG",
+    "author": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "description": "Château de Chambord",
+    "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chambord_-_Loir-Et-Cher.JPG"
+  },
+  {
+    "id": "corse",
+    "file": "assets/regions/corse.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Bonifacio phare Madonetta.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "description": "Bonifacio, La Madonetta lighthouse",
+    "url": "https://commons.wikimedia.org/wiki/File:Bonifacio_phare_Madonetta.jpg"
+  },
+  {
+    "id": "grand-est",
+    "file": "assets/regions/grand-est.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Cathédrale Notre-Dame - extérieur - façade (Strasbourg).jpg",
+    "author": "Gzen92",
+    "license": "CC BY-SA 4.0",
+    "description": "Strasbourg Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_-_ext%C3%A9rieur_-_fa%C3%A7ade_%28Strasbourg%29.jpg"
+  },
+  {
+    "id": "hauts-de-france",
+    "file": "assets/regions/hauts-de-france.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Vieux-Lille 01.jpg",
+    "author": "Wikimedia Commons",
+    "license": "CC BY-SA",
+    "description": "Vieux-Lille",
+    "url": "https://commons.wikimedia.org/wiki/File:Vieux-Lille_01.jpg"
+  },
+  {
+    "id": "ile-de-france",
+    "file": "assets/regions/ile-de-france.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Eiffel Tower from Champ-de-Mars, Paris 5 February 2019.jpg",
+    "author": "Alexandre Prévot",
+    "license": "CC BY-SA 2.0",
+    "description": "Eiffel Tower",
+    "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Champ-de-Mars%2C_Paris_5_February_2019.jpg"
+  },
+  {
+    "id": "normandie",
+    "file": "assets/regions/normandie.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Le Mont-Saint-Michel depuis la chaussée.JPG",
+    "author": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "description": "Mont-Saint-Michel",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_depuis_la_chauss%C3%A9e.JPG"
+  },
+  {
+    "id": "nouvelle-aquitaine",
+    "file": "assets/regions/nouvelle-aquitaine.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "DunePyla.JPG",
+    "author": "Larrousiney",
+    "license": "GFDL / CC BY-SA 3.0",
+    "description": "Dune du Pilat",
+    "url": "https://commons.wikimedia.org/wiki/File:DunePyla.JPG"
+  },
+  {
+    "id": "occitanie",
+    "file": "assets/regions/occitanie.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "La Cité de Carcassonne.JPG",
+    "author": "Hambror",
+    "license": "GFDL / CC BY-SA 3.0",
+    "description": "Cité de Carcassonne",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Cit%C3%A9_de_Carcassonne.JPG"
+  },
+  {
+    "id": "pays-de-la-loire",
+    "file": "assets/regions/pays-de-la-loire.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "MIN 8006 V1.jpg",
+    "author": "Wikimedia Commons",
+    "license": "CC BY-SA",
+    "description": "Les Machines de l’île, Nantes",
+    "url": "https://commons.wikimedia.org/wiki/File:MIN_8006_V1.jpg"
+  },
+  {
+    "id": "provence-alpes-cote-dazur",
+    "file": "assets/regions/provence-alpes-cote-dazur.jpg",
+    "source": "Wikimedia Commons",
+    "filename": "Champ de lavande.JPG",
+    "author": "Brice / Wikimedia Commons",
+    "license": "GFDL / CC BY-SA 3.0",
+    "description": "Lavender field, Plateau de Valensole",
+    "url": "https://commons.wikimedia.org/wiki/File:Champ_de_lavande.JPG"
+  }
+]
