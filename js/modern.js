@@ -2,6 +2,7 @@ import {
   boot, t, escapeHtml, shuffle, printStars, bestStar, getStar, addWrong, speak, cleanSpeak,
   setMain, scrollTop, starsForMistakes, getLang,
 } from "./app.js";
+import { maybeCelebrateLetter } from "./letters.js";
 
 const data = await boot("learn");
 document.title = `FRANGLAIS · ${t("modern.title")}`;
@@ -157,9 +158,31 @@ function renderLearn() {
 
 /* ---------------- quiz ---------------- */
 
+function hasOfficial(x) {
+  const s = String(typeof x === "string" ? x : (x && x.frOfficial) || "").trim();
+  return Boolean(s) && !s.startsWith("（无") && !s.startsWith("(无");
+}
+
+function normalizeText(s) {
+  return String(s || "").toLowerCase().replace(/[\s'’·,，、/（）()]/g, "");
+}
+
+/* Would showing `prompt` give away `answer` (one contains the other)? */
+function leaks(prompt, answer) {
+  const p = normalizeText(prompt);
+  const a = normalizeText(answer);
+  if (!p || !a) return true;
+  return p.includes(a) || a.includes(p);
+}
+
+function englishPrompt(item) {
+  if (item.id === "modern:iphone") return "iPhone";
+  return item.en;
+}
+
 function uniqueOptions(correct, poolValues) {
   const opts = [correct];
-  const pool = shuffle(poolValues).filter((v) => v && !opts.includes(v) && !String(v).startsWith("（无"));
+  const pool = shuffle(poolValues).filter((v) => v && !opts.includes(v) && !String(v).startsWith("（无") && !String(v).startsWith("(无"));
   for (const v of pool) { if (opts.length >= 4) break; opts.push(v); }
   if (opts.length < 4) {
     const all = shuffle(allWords.map((w) => w.frCommon).concat(allWords.map((w) => w.en)));
@@ -168,29 +191,52 @@ function uniqueOptions(correct, poolValues) {
   return shuffle(opts.slice(0, 4));
 }
 
+/* Two-way quiz:
+   - official: show the everyday word  → ask for the official / recommended word
+   - common:   show the official word  → ask what people actually say
+   - english:  English word / loan (or a term whose official and everyday forms coincide)
+               → ask for the French term
+   The prompt never contains its own answer. */
 function buildQuiz(lv) {
   const list = levelItems(lv.level);
+  const offPool = list.map((x) => x.frOfficial).filter(hasOfficial);
+  const comPool = list.map((x) => x.frCommon);
+  const enPool = list.map((x) => x.en);
   const qs = [];
   list.forEach((item, i) => {
-    let type = i < 5 ? "common" : i < 8 ? "official" : "reverse";
-    if (type === "official" && (!item.frOfficial || String(item.frOfficial).startsWith("（无"))) type = "reverse";
-    if (type === "common") {
-      const correct = item.frCommon;
+    const off = hasOfficial(item) ? item.frOfficial : "";
+    const com = item.frCommon || "";
+    const canOfficial = Boolean(off && com && !leaks(com, off));
+    const canCommon = Boolean(off && com && !leaks(off, com));
+    const same = !off || normalizeText(off) === normalizeText(com);
+    let type;
+    if (same) {
+      type = "english";
+    } else if (i % 2 === 0) {
+      type = canOfficial ? "official" : (canCommon ? "common" : "english");
+    } else {
+      type = canCommon ? "common" : (canOfficial ? "official" : "english");
+    }
+    if (type === "official") {
       qs.push({
-        type, item, prompt: item.en, promptClass: "", ask: t("modern.askCommon"),
-        correct, options: uniqueOptions(correct, list.map((x) => x.frCommon)),
+        type, item, prompt: com, promptLabel: t("modern.promptCommon"), promptClass: "", ask: t("modern.askOfficial"),
+        correct: off, options: uniqueOptions(off, offPool),
       });
-    } else if (type === "official") {
-      const correct = item.frOfficial;
+    } else if (type === "common") {
       qs.push({
-        type, item, prompt: item.en, promptClass: "", ask: t("modern.askOfficial"),
-        correct, options: uniqueOptions(correct, list.map((x) => x.frOfficial)),
+        type, item, prompt: off, promptLabel: t("modern.promptOfficial"), promptClass: "", ask: t("modern.askCommon"),
+        correct: com, options: uniqueOptions(com, comPool),
+      });
+    } else if (type === "english") {
+      const target = off || com;
+      qs.push({
+        type, item, prompt: englishPrompt(item), promptLabel: t("modern.promptEnglish"), promptClass: "", ask: t("modern.askFrench"),
+        correct: target, options: uniqueOptions(target, off ? offPool : comPool),
       });
     } else {
-      const correct = item.en;
       qs.push({
-        type, item, prompt: item.frCommon, promptClass: "fr", ask: t("modern.askReverse"),
-        correct, options: uniqueOptions(correct, list.map((x) => x.en)),
+        type: "reverse", item, prompt: com, promptLabel: t("modern.promptCommon"), promptClass: "fr", ask: t("modern.askReverse"),
+        correct: item.en, options: uniqueOptions(item.en, enPool),
       });
     }
   });
@@ -204,7 +250,10 @@ function startQuiz() {
 }
 
 function typeLabel(type) {
-  return type === "common" ? t("modern.qCommon") : type === "official" ? t("modern.qOfficial") : t("modern.qReverse");
+  if (type === "official") return t("modern.qOfficial");
+  if (type === "common") return t("modern.qCommon");
+  if (type === "english") return t("modern.qEnglish");
+  return t("modern.qReverse");
 }
 
 function renderQuiz() {
@@ -216,7 +265,7 @@ function renderQuiz() {
   const ok = q.answered && chosenVal === item.correct;
   const optsHtml = item.options.map((val, i) => {
     let cls = "opt-btn";
-    if (item.type === "common" || item.type === "official") cls += " fr-opt";
+    if (item.type === "common" || item.type === "official" || item.type === "english") cls += " fr-opt";
     if (q.answered) {
       if (val === item.correct) cls += " is-correct";
       else if (q.chosen === i) cls += " is-wrong";
@@ -247,6 +296,7 @@ function renderQuiz() {
         <span class="pill blue">${escapeHtml(typeLabel(item.type))}</span>
         <span class="small muted">${escapeHtml(w.cn)}</span>
       </div>
+      <div class="quiz-prompt-label">${escapeHtml(item.promptLabel)}</div>
       <div class="quiz-prompt ${item.promptClass}">${escapeHtml(item.prompt)}</div>
       <div class="quiz-ask">${escapeHtml(item.ask)}</div>
       <div class="quiz-options">${optsHtml}</div>
@@ -272,7 +322,7 @@ function choose(i) {
     addWrong({
       id: w.id,
       source: "modern",
-      question: `${item.prompt} → ${typeLabel(item.type)}？`,
+      question: `${item.prompt} → ${item.ask}`,
       correct: item.correct,
       mine: val,
       options: item.options,
@@ -323,6 +373,7 @@ function finishQuiz() {
     </section>
   `);
   scrollTop();
+  maybeCelebrateLetter("n3");
 }
 
 /* ---------------- flip & speech ---------------- */

@@ -2,6 +2,7 @@ import {
   boot, t, escapeHtml, shuffle, pickN, printStars, bestStar, getStar, addWrong,
   toast, setMain, scrollTop, starsForMistakes,
 } from "./app.js";
+import { maybeCelebrateLetter } from "./letters.js";
 
 const data = await boot("learn");
 document.title = `FRANGLAIS · ${t("unit2.title")}`;
@@ -377,6 +378,7 @@ function finishQuiz() {
     </section>
   `);
   scrollTop();
+  maybeCelebrateLetter("n1");
 }
 
 /* ---------------- events ---------------- */

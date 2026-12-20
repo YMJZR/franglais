@@ -6,6 +6,7 @@ export const KEYS = {
   lang: "franglais_v1_lang",
   map: "franglais_v1_map",
   read: "franglais_v1_read",
+  letters: "franglais_v1_letters",
   modernSeen: "franglais_v1_modern_seen",
 };
 

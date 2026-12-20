@@ -1,4 +1,5 @@
 import { boot, t, escapeHtml, setMain, scrollTop, getWrongbook, getLang, loadRegions } from "./app.js";
+import { LETTER_IDS, chapterComplete, isLetterSeen, letterMeta, openLetter, unlockedCount } from "./letters.js";
 
 const data = await boot("about");
 const regionsData = await loadRegions();
@@ -33,6 +34,35 @@ const statLabels = getLang() === "zh"
     ? ["Français", "Latin", "Germanique", "Autre"]
     : ["French", "Latin", "Germanic", "Other"];
 
+function letterBoxHTML() {
+  const cards = LETTER_IDS.map((id) => {
+    const lm = letterMeta(id);
+    const state = chapterComplete(id) ? (isLetterSeen(id) ? "seen" : "new") : "locked";
+    const status = state === "locked" ? t("letter.statusLocked") : state === "new" ? t("letter.statusNew") : t("letter.statusSeen");
+    const inner = `
+      <span class="letter-entry-seal ${escapeHtml(lm.tone)}" aria-hidden="true">${state === "locked" ? "?" : escapeHtml(lm.seal)}</span>
+      <span class="letter-entry-body">
+        <strong>${escapeHtml(state === "locked" ? t("letter.storyLockedTitle") : lm.title)}</strong>
+        <small>${escapeHtml(lm.subtitle)}</small>
+        <span class="letter-entry-status ${state}">${escapeHtml(status)}</span>
+      </span>`;
+    return state === "locked"
+      ? `<div class="letter-entry locked" aria-disabled="true">${inner}</div>`
+      : `<button type="button" class="letter-entry ${state}" data-open-letter="${escapeHtml(id)}">${inner}</button>`;
+  }).join("");
+  return `
+    <section class="prose-section letter-box-section" aria-labelledby="letter-box-title">
+      <h2 id="letter-box-title">${escapeHtml(t("letter.archiveTitle"))} <span class="letter-box-count">${escapeHtml(t("letter.boxCount", { n: unlockedCount() }))}</span></h2>
+      <p>${escapeHtml(t("letter.archiveSub"))}</p>
+      <div class="letter-box-list">${cards}</div>
+    </section>`;
+}
+
+function refreshLetterBox() {
+  const box = document.querySelector(".letter-box-section");
+  if (box) box.outerHTML = letterBoxHTML();
+}
+
 setMain(`
   <div class="page-head">
     <p class="eyebrow">${escapeHtml(t("about.eyebrow"))}</p>
@@ -41,6 +71,8 @@ setMain(`
   </div>
 
   <div class="prose">
+    ${letterBoxHTML()}
+
     <section class="prose-section">
       <h2>${escapeHtml(t("about.whatTitle"))}</h2>
       <p>${escapeHtml(t("about.whatBody"))}</p>
@@ -134,3 +166,9 @@ setMain(`
 `);
 
 scrollTop();
+
+document.getElementById("main").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-open-letter]");
+  if (!btn) return;
+  openLetter(btn.dataset.openLetter, { onClose: refreshLetterBox });
+});

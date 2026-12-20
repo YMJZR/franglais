@@ -1,6 +1,7 @@
 import {
   boot, t, escapeHtml, openSheet, readJSON, writeJSON, KEYS, setMain,
 } from "./app.js";
+import { openLetter, chapterComplete, isLetterSeen, letterMeta } from "./letters.js";
 
 const data = await boot("learn");
 const id = document.body.dataset.story || "n1";
@@ -95,6 +96,8 @@ setMain(`
     </div>
   </section>
 
+  <div id="letter-entry-slot"></div>
+
   <div class="story-nav">
     ${prev ? `<a class="btn btn-soft btn-sm" href="${prev}">← ${escapeHtml(t("story.prev"))}</a>` : `<span></span>`}
     ${next ? `<a class="btn btn-soft btn-sm" href="${next}">${escapeHtml(t("story.next"))} →</a>` : `<span></span>`}
@@ -103,6 +106,38 @@ setMain(`
     <a class="btn btn-ghost btn-block" href="index.html">${escapeHtml(t("story.backHome"))}</a>
   </div>
 `);
+
+function renderLetterEntry() {
+  const slot = document.getElementById("letter-entry-slot");
+  const lm = letterMeta(id);
+  if (!slot || !lm) return;
+  const state = chapterComplete(id) ? (isLetterSeen(id) ? "seen" : "new") : "locked";
+  const sub = state === "locked" ? t("letter.storyLocked") : state === "new" ? t("letter.storyNew") : t("letter.storySeen");
+  slot.innerHTML = `
+    <section class="section letter-entry-section" aria-labelledby="letter-entry-title">
+      <div class="section-head">
+        <div>
+          <h2 id="letter-entry-title">${escapeHtml(t("letter.archiveTitle"))}</h2>
+          <p class="section-sub">${escapeHtml(sub)}</p>
+        </div>
+      </div>
+      <button type="button" class="letter-entry ${state}" data-open-letter="${escapeHtml(id)}" ${state === "locked" ? "disabled" : ""}>
+        <span class="letter-entry-seal ${escapeHtml(lm.tone)}" aria-hidden="true">${state === "locked" ? "?" : escapeHtml(lm.seal)}</span>
+        <span class="letter-entry-body">
+          <strong>${escapeHtml(state === "locked" ? t("letter.storyLockedTitle") : lm.title)}</strong>
+          <small>${escapeHtml(state === "locked" ? t("letter.lockedShort") : lm.subtitle)}</small>
+        </span>
+        <span class="letter-entry-go" aria-hidden="true">${state === "locked" ? "…" : "→"}</span>
+      </button>
+    </section>`;
+}
+renderLetterEntry();
+
+document.getElementById("main").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-open-letter]");
+  if (!btn || btn.disabled) return;
+  openLetter(btn.dataset.openLetter, { onClose: renderLetterEntry });
+});
 
 document.getElementById("story-text")?.addEventListener("click", (e) => {
   const btn = e.target.closest(".kw");

@@ -3,6 +3,7 @@ import {
   getStars, getStar, getLang, setTitle,
 } from "./app.js";
 import { modernMapSVG, historyMapSVG, REGION_ORDER } from "./map.js";
+import { chapterComplete } from "./letters.js";
 
 const data = await boot("home");
 const regionsData = await loadRegions();
@@ -262,16 +263,19 @@ const nodes = [
     activities: [t("home.cardModern")],
   },
 ];
-document.getElementById("timeline-list").innerHTML = nodes.map((node) => `
+document.getElementById("timeline-list").innerHTML = nodes.map((node) => {
+  const letterOn = chapterComplete("n" + Number(node.n));
+  return `
   <div class="tl-item ${node.cls}">
     <div class="tl-num" aria-hidden="true">${node.n}</div>
     <a class="tl-card" href="${node.href}">
       <h3>${escapeHtml(t(node.title))}</h3>
       <p>${escapeHtml(t(node.sub))}</p>
-      <div class="tl-activities">${node.activities.map((a) => `<span class="pill">${escapeHtml(a)}</span>`).join("")}</div>
+      <div class="tl-activities">${node.activities.map((a) => `<span class="pill">${escapeHtml(a)}</span>`).join("")}${letterOn ? `<span class="pill gold">✉ ${escapeHtml(t("letter.pill"))}</span>` : ""}</div>
       <div class="tl-foot">
         <span class="tl-stars">${escapeHtml(t("home.nodeStars"))} · ${node.done}/${node.total} · ${node.stars}★</span>
         <span class="tl-go">${escapeHtml(t("home.nodeRead"))} →</span>
       </div>
     </a>
-  </div>`).join("");
+  </div>`;
+}).join("");

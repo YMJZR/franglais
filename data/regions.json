@@ -1,6 +1,6 @@
 {
-  "title": "FRANGLAIS 法国大区卡片 v3",
-  "note": "每张卡片：大区名(Fr)·首府(Fr) / 大区名(Ch)·首府(Ch) / 若干代表元素（4–6 个关键词，含法中对照） / 竖版代表图。不再使用“特点/代表美食”标签。",
+  "title": "FRANGLAIS 法国大区卡片 v4",
+  "note": "按《FRANGLAIS大区卡片_审阅_v2》重新录入每区代表元素（4–5 个，含法中对照；删去原稿中画线删除的条目，补入“老工业矿区”“四叶草”“巴黎圣日耳曼”“玫瑰之城”等）。",
   "regions": [
     {
       "id": "auvergne-rhone-alpes",
@@ -12,10 +12,6 @@
         {
           "cn": "里昂灯光节",
           "fr": "Fête des Lumières"
-        },
-        {
-          "cn": "博若莱新酒",
-          "fr": "Beaujolais nouveau"
         },
         {
           "cn": "阿尔卑斯滑雪",
@@ -58,10 +54,6 @@
         {
           "cn": "孔泰奶酪",
           "fr": "comté"
-        },
-        {
-          "cn": "特级葡萄园之路",
-          "fr": "route des Grands Crus"
         }
       ],
       "image_desc": "勃艮第葡萄园",
@@ -116,10 +108,6 @@
           "fr": "châteaux de la Loire"
         },
         {
-          "cn": "香波堡",
-          "fr": "château de Chambord"
-        },
-        {
           "cn": "圣女贞德",
           "fr": "Jeanne d'Arc"
         },
@@ -146,12 +134,12 @@
       "capital_cn": "阿雅克肖",
       "highlights": [
         {
-          "cn": "拿破仑故居",
-          "fr": "maison de Napoléon"
+          "cn": "拿破仑",
+          "fr": "Napoléon"
         },
         {
-          "cn": "美丽岛",
-          "fr": "Île de Beauté"
+          "cn": "四叶草",
+          "fr": "trèfle à quatre feuilles"
         },
         {
           "cn": "科西嘉语",
@@ -160,15 +148,6 @@
         {
           "cn": "猪肝香肠",
           "fr": "figatellu"
-        },
-        {
-          "cn": "山地徒步",
-          "fr": "randonnée en montagne"
-        },
-        {
-          "cn": "斯坎多拉自然保护区",
-          "fr": "réserve naturelle de Scandola",
-          "note": "UNESCO 世界遗产"
         }
       ],
       "image_desc": "科西嘉海岸",
@@ -197,17 +176,8 @@
           "fr": "choucroute"
         },
         {
-          "cn": "洛林咸派",
-          "fr": "quiche lorraine"
-        },
-        {
-          "cn": "香槟区",
+          "cn": "香槟",
           "fr": "Champagne"
-        },
-        {
-          "cn": "兰斯圣母大教堂",
-          "fr": "cathédrale Notre-Dame de Reims",
-          "note": "法国国王加冕地；1429 年查理七世在此加冕"
         }
       ],
       "image_desc": "斯特拉斯堡大教堂",
@@ -236,8 +206,8 @@
           "fr": "lieux de mémoire de la Grande Guerre"
         },
         {
-          "cn": "青口薯条",
-          "fr": "moules-frites"
+          "cn": "老工业矿区",
+          "fr": "bassin minier"
         },
         {
           "cn": "北部啤酒",
@@ -274,9 +244,8 @@
           "fr": "capitale de la mode"
         },
         {
-          "cn": "凯旋门",
-          "fr": "Arc de Triomphe",
-          "note": ""
+          "cn": "巴黎圣日耳曼",
+          "fr": "Paris Saint-Germain"
         }
       ],
       "image_desc": "埃菲尔铁塔",
@@ -311,11 +280,6 @@
         {
           "cn": "苹果酒",
           "fr": "cidre"
-        },
-        {
-          "cn": "鲁昂圣女贞德殉难地",
-          "fr": "Place du Vieux-Marché, Rouen",
-          "note": "1431 年贞德在此被处火刑"
         }
       ],
       "image_desc": "圣米歇尔山",
@@ -336,16 +300,8 @@
           "fr": "vins de Bordeaux"
         },
         {
-          "cn": "可丽露",
+          "cn": "甜品可丽露",
           "fr": "cannelé"
-        },
-        {
-          "cn": "拉斯科洞穴",
-          "fr": "grottes de Lascaux"
-        },
-        {
-          "cn": "皮拉沙丘",
-          "fr": "dune du Pilat"
         },
         {
           "cn": "巴斯克文化",
@@ -379,21 +335,13 @@
           "fr": "occitan"
         },
         {
-          "cn": "卡苏莱炖菜",
-          "fr": "cassoulet"
-        },
-        {
           "cn": "空客总部",
           "fr": "Airbus"
         },
         {
-          "cn": "米迪运河",
-          "fr": "canal du Midi"
-        },
-        {
-          "cn": "加尔桥",
-          "fr": "Pont du Gard",
-          "note": "罗马引水渠，UNESCO 世界遗产"
+          "cn": "“玫瑰之城”",
+          "fr": "la ville rose",
+          "note": "图卢兹的别称"
         }
       ],
       "image_desc": "卡尔卡松城堡",
@@ -410,29 +358,12 @@
       "capital_cn": "南特",
       "highlights": [
         {
-          "cn": "南特机械岛",
-          "fr": "Machines de l'île"
-        },
-        {
-          "cn": "勒芒24小时",
-          "fr": "24 Heures du Mans"
-        },
-        {
-          "cn": "南特蛋糕",
-          "fr": "gâteau nantais"
-        },
-        {
           "cn": "大西洋海岸",
           "fr": "côte atlantique"
         },
         {
           "cn": "卢瓦尔河",
           "fr": "Loire"
-        },
-        {
-          "cn": "狂人国",
-          "fr": "Puy du Fou",
-          "note": "旺代省历史主题公园"
         }
       ],
       "image_desc": "南特机械岛 / 卢瓦尔河",
@@ -459,10 +390,6 @@
         {
           "cn": "普罗旺斯桃红葡萄酒",
           "fr": "vin rosé de Provence"
-        },
-        {
-          "cn": "阿尔勒罗马遗迹",
-          "fr": "monuments romains d'Arles"
         },
         {
           "cn": "马赛鱼汤",

@@ -1448,3 +1448,120 @@ p { margin: 0; }
 .bonus-details { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-radius: 15px; padding: 10px 12px; box-shadow: var(--shadow-sm); }
 .bonus-details summary { font-family: var(--serif); font-size: 16px; font-weight: 700; color: var(--uk); cursor: pointer; }
 .bonus-details[open] summary { margin-bottom: 4px; }
+
+/* =========================================================
+   v3.3 · modern quiz prompt label + easter-egg letters
+   ========================================================= */
+.quiz-prompt-label {
+  text-align: center; font-size: 10px; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--fr-dark); margin-top: 6px;
+}
+.quiz-prompt-label + .quiz-prompt { margin-top: 2px; }
+
+/* letter box in About + entry card in story pages */
+.letter-box-section h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.letter-box-count {
+  font-family: var(--sans); font-size: 11px; font-weight: 800; color: #7A5208;
+  background: var(--gold-soft); border-radius: 999px; padding: 2px 9px; white-space: nowrap; letter-spacing: 0;
+}
+.letter-box-list { display: grid; gap: 8px; margin-top: 10px; }
+.letter-entry {
+  display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 10px; align-items: center;
+  width: 100%; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 15px;
+  padding: 10px 11px; box-shadow: var(--shadow-sm); color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+}
+button.letter-entry { cursor: pointer; }
+button.letter-entry.new { border-color: rgba(201, 138, 18, 0.45); background: linear-gradient(180deg, #FFFDF6, #FFFFFF); }
+.letter-entry.locked { opacity: 0.74; background: #F7F8F6; box-shadow: none; }
+.letter-entry-seal {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  font-family: var(--serif); font-weight: 700; font-size: 17px; color: #fff;
+  background: radial-gradient(circle at 35% 30%, #4F77A8, #1D3557 72%);
+  box-shadow: 0 4px 10px rgba(29, 53, 87, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.28);
+}
+.letter-entry-seal.red { background: radial-gradient(circle at 35% 30%, #F06A73, #B4232C 72%); box-shadow: 0 4px 10px rgba(180, 35, 44, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.28); }
+.letter-entry-seal.gold { background: radial-gradient(circle at 35% 30%, #E7B646, #9A6808 72%); box-shadow: 0 4px 10px rgba(154, 104, 8, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.28); }
+.letter-entry.locked .letter-entry-seal { background: #C9CED6; box-shadow: none; }
+.letter-entry-body { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.letter-entry-body strong { font-family: var(--serif); font-size: 15.5px; line-height: 1.3; color: var(--ink); }
+.letter-entry-body small { font-size: 11px; color: var(--muted); line-height: 1.4; }
+.letter-entry-status { font-size: 10px; font-weight: 800; margin-top: 3px; letter-spacing: 0.02em; color: var(--muted); }
+.letter-entry-status.new { color: var(--fr-dark); }
+.letter-entry-status.seen { color: var(--ok-dark); }
+.letter-entry-go { font-size: 16px; color: var(--muted); font-weight: 700; }
+.letter-entry-section { margin-top: 16px; }
+
+/* full-screen letter overlay with fireworks */
+body.letter-open { overflow: hidden; }
+.letter-overlay {
+  position: fixed; inset: 0; z-index: 140; display: flex; align-items: flex-start; justify-content: center;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(18px, env(safe-area-inset-bottom));
+  background: radial-gradient(130% 90% at 50% 0%, #1E3A66 0%, #0E1C36 62%, #091326 100%);
+  overflow-y: auto; opacity: 0; transition: opacity 0.28s ease;
+}
+.letter-overlay.is-open { opacity: 1; }
+.fireworks-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.letter-fire-banner {
+  position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 4px; text-align: center; color: #fff; pointer-events: none; padding: 24px;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+.letter-overlay.is-letter .letter-fire-banner { opacity: 0; transform: scale(1.06); }
+.lfb-kicker { font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: #FFD166; font-weight: 800; }
+.lfb-title { font-family: var(--serif); font-size: 34px; font-weight: 700; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+.lfb-sub { font-size: 12.5px; color: rgba(255, 255, 255, 0.82); margin-top: 4px; }
+.letter-stage {
+  position: relative; z-index: 2; width: 100%; max-width: 398px; margin: auto;
+  opacity: 0; transform: translateY(18px) scale(0.95);
+  transition: opacity 0.5s ease, transform 0.65s cubic-bezier(0.2, 0.85, 0.25, 1);
+}
+.letter-overlay.is-letter .letter-stage { opacity: 1; transform: none; }
+.letter-paper {
+  position: relative; overflow: hidden; color: #2A2F3A; border-radius: 16px; padding: 18px 18px 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 30%),
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(29, 53, 87, 0.055) 31px 32px),
+    #FBF5E6;
+  border: 1px solid rgba(201, 138, 18, 0.35);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42), inset 0 0 0 4px rgba(255, 255, 255, 0.35), inset 0 0 0 5px rgba(120, 90, 40, 0.12);
+}
+.letter-paper::after {
+  content: ""; position: absolute; top: 0; right: 0; width: 0; height: 0;
+  border-style: solid; border-width: 0 28px 28px 0; border-color: transparent rgba(201, 138, 18, 0.3) transparent transparent;
+}
+.letter-overlay.is-letter .letter-paper { animation: letterUnfold 0.7s cubic-bezier(0.2, 0.85, 0.25, 1) both; }
+@keyframes letterUnfold {
+  0% { opacity: 0; transform: translateY(26px) rotateX(-16deg) scale(0.94); }
+  100% { opacity: 1; transform: none; }
+}
+.letter-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-right: 16px; }
+.letter-seal {
+  width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; flex: none;
+  color: #fff; font-family: var(--serif); font-weight: 700; font-size: 17px;
+  background: radial-gradient(circle at 35% 30%, #4F77A8, #1D3557 72%);
+  box-shadow: 0 4px 10px rgba(29, 53, 87, 0.28), inset 0 0 0 2px rgba(255, 255, 255, 0.28);
+}
+.letter-seal.red { background: radial-gradient(circle at 35% 30%, #F06A73, #B4232C 72%); box-shadow: 0 4px 10px rgba(180, 35, 44, 0.28), inset 0 0 0 2px rgba(255, 255, 255, 0.28); }
+.letter-seal.gold { background: radial-gradient(circle at 35% 30%, #E7B646, #9A6808 72%); box-shadow: 0 4px 10px rgba(154, 104, 8, 0.28), inset 0 0 0 2px rgba(255, 255, 255, 0.28); }
+.letter-imagined {
+  font-size: 9.5px; font-weight: 800; letter-spacing: 0.03em; color: #7A5A18; white-space: nowrap;
+  background: rgba(201, 138, 18, 0.14); border: 1px solid rgba(201, 138, 18, 0.3); border-radius: 999px; padding: 3px 8px;
+}
+.letter-eyebrow { margin: 0; font-size: 10px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--fr-dark); }
+.letter-title { margin: 2px 0 0; font-family: var(--serif); font-size: 24px; line-height: 1.25; color: var(--uk); }
+.letter-date { margin: 3px 0 0; font-size: 12px; color: #6A5A3A; font-family: var(--serif); font-style: italic; }
+.letter-rule { display: flex; align-items: center; gap: 8px; margin: 10px 0 12px; }
+.letter-rule::before, .letter-rule::after { content: ""; height: 1px; flex: 1; background: rgba(120, 90, 40, 0.25); }
+.letter-rule span { width: 6px; height: 6px; background: var(--fr); transform: rotate(45deg); display: block; flex: none; }
+.letter-greeting { margin: 0 0 8px; font-family: var(--serif); font-size: 16.5px; font-weight: 700; color: #23304A; line-height: 1.5; }
+.letter-body { margin: 0; font-family: var(--serif); font-size: 15.5px; line-height: 1.95; color: #2D3546; text-align: justify; }
+.letter-sign { margin-top: 14px; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; }
+.letter-sign-name { font-family: var(--serif); font-size: 15px; font-weight: 700; color: #23304A; }
+.letter-sign-fr { font-family: var(--serif); font-size: 13px; font-style: italic; color: #6A5A3A; line-height: 1.45; }
+.letter-note { margin: 12px 0 0; padding-top: 8px; border-top: 1px dashed rgba(120, 90, 40, 0.3); font-size: 10.5px; color: #7C6A4A; line-height: 1.55; }
+.letter-close-btn { margin-top: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  .letter-stage, .letter-fire-banner, .letter-overlay { transition: none !important; }
+  .letter-overlay.is-letter .letter-paper { animation: none !important; }
+}

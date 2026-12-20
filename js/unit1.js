@@ -2,6 +2,7 @@ import {
   boot, t, escapeHtml, shuffle, letterCount, domainName, printStars, bestStar, getStar,
   addWrong, toast, setMain, scrollTop, starsForMistakes, pickN,
 } from "./app.js";
+import { maybeCelebrateLetter } from "./letters.js";
 
 const data = await boot("learn");
 document.title = `FRANGLAIS · ${t("unit1.title")}`;
@@ -454,6 +455,7 @@ function finishSession() {
   S.resultStars = stars;
   if (!S.practice) bestStar(`unit1:${S.domain.id}`, stars);
   renderResult();
+  if (!S.practice) maybeCelebrateLetter("n1");
 }
 
 function renderResult() {

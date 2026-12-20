@@ -2,6 +2,7 @@ import {
   boot, t, escapeHtml, shuffle, printStars, bestStar, getStar, addWrong,
   setMain, scrollTop, starsForMistakes,
 } from "./app.js";
+import { maybeCelebrateLetter } from "./letters.js";
 
 const data = await boot("learn");
 document.title = `FRANGLAIS · ${t("faux.title")}`;
@@ -220,6 +221,7 @@ function finishLevel() {
     </section>
   `);
   scrollTop();
+  maybeCelebrateLetter("n2");
 }
 
 document.getElementById("main").addEventListener("click", (e) => {
